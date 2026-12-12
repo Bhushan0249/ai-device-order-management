@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl_role">
+    <sys_security_acl_role action="INSERT_OR_UPDATE">
+        <sys_class_name>sys_security_acl_role</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-11 17:03:49</sys_created_on>
+        <sys_id>2beb4b9293895f148b6b33277bba1069</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_2312087_ai_dev_0_device_request.x_2312087_ai_dev_0.device_management</sys_name>
+        <sys_package display_value="AI Device Order Management" source="x_2312087_ai_dev_0">d7061a8593851fd08b6b33277bba106b</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="AI Device Order Management">d7061a8593851fd08b6b33277bba106b</sys_scope>
+        <sys_security_acl display_value="x_2312087_ai_dev_0_device_request">ffa4b4dd93859fd08b6b33277bba105b</sys_security_acl>
+        <sys_update_name>sys_security_acl_role_2beb4b9293895f148b6b33277bba1069</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-11 17:03:49</sys_updated_on>
+        <sys_user_role display_value="x_2312087_ai_dev_0.device_management" name="x_2312087_ai_dev_0.device_management">55f9f44293c51b148b6b33277bba10a6</sys_user_role>
+    </sys_security_acl_role>
+</record_update>

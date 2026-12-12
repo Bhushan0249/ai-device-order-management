@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="f536415993899fd08b6b33277bba10d7" extends="cmdb_ci" label="AI Devices" max_length="40" name="x_2312087_ai_dev_0_ai_devices" type="collection">
+        <element label="Price" max_length="38" name="price" type="decimal"/>
+        <element attributes="edge_encryption_enabled=true" default="javascript:global.getNextObjNumberPadded();" label="Number" max_length="40" name="number" type="string"/>
+        <element attributes="edge_encryption_enabled=true" choice="1" label="Device category" max_length="40" name="device_category" type="string">
+            <choice>
+                <element inactive_on_update="false" label="AI glasses" sequence="1" value="ai_glasses"/>
+                <element inactive_on_update="false" label="Smart hat" sequence="2" value="smart_hat"/>
+                <element inactive_on_update="false" label="Environmental sensor" sequence="3" value="environmental_sensor"/>
+                <element inactive_on_update="false" label="Safety drone" sequence="0" value="safety_drone"/>
+            </choice>
+        </element>
+    </element>
+</database>
