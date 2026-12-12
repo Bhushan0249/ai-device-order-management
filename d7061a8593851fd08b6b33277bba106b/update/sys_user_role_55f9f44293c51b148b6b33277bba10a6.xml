@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_user_role">
+    <sys_user_role action="INSERT_OR_UPDATE">
+        <assignable_by/>
+        <can_delegate>true</can_delegate>
+        <description>Full access on devices and device requests</description>
+        <elevated_privilege>false</elevated_privilege>
+        <federated_id>Uta17FobJtLl8JZv2ATGxldj36jiZSVuyiFv1dscLSE=</federated_id>
+        <grantable>true</grantable>
+        <includes_roles/>
+        <name>x_2312087_ai_dev_0.device_management</name>
+        <scoped_admin>false</scoped_admin>
+        <suffix>device_management</suffix>
+        <sys_class_name>sys_user_role</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-10 11:49:32</sys_created_on>
+        <sys_id>55f9f44293c51b148b6b33277bba10a6</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_2312087_ai_dev_0.device_management</sys_name>
+        <sys_package display_value="AI Device Order Management" source="x_2312087_ai_dev_0">d7061a8593851fd08b6b33277bba106b</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="AI Device Order Management">d7061a8593851fd08b6b33277bba106b</sys_scope>
+        <sys_update_name>sys_user_role_55f9f44293c51b148b6b33277bba10a6</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-10 11:49:32</sys_updated_on>
+    </sys_user_role>
+</record_update>
