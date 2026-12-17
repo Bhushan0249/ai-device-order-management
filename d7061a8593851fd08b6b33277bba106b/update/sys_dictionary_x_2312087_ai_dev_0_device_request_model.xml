@@ -5,7 +5,7 @@
         <attributes>edge_encryption_enabled=true</attributes>
         <audit>false</audit>
         <calculation/>
-        <choice>0</choice>
+        <choice/>
         <choice_field/>
         <choice_table/>
         <column_label>Model</column_label>
@@ -27,7 +27,7 @@
         <formula/>
         <function_definition/>
         <function_field>false</function_field>
-        <internal_type display_value="String">string</internal_type>
+        <internal_type display_value="Reference">reference</internal_type>
         <mandatory>false</mandatory>
         <max_length>40</max_length>
         <name>x_2312087_ai_dev_0_device_request</name>
@@ -36,7 +36,7 @@
         <read_only>true</read_only>
         <read_only_option>instance_configured</read_only_option>
         <read_roles/>
-        <reference/>
+        <reference display_value="" name="cmdb_model">cmdb_model</reference>
         <reference_cascade_rule/>
         <reference_floats>false</reference_floats>
         <reference_key/>
@@ -54,7 +54,7 @@
         <sys_scope display_value="AI Device Order Management">d7061a8593851fd08b6b33277bba106b</sys_scope>
         <sys_update_name>sys_dictionary_x_2312087_ai_dev_0_device_request_model</sys_update_name>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-12-08 07:33:01</sys_updated_on>
+        <sys_updated_on>2026-12-16 15:47:38</sys_updated_on>
         <table_reference>false</table_reference>
         <text_index>false</text_index>
         <unique>false</unique>

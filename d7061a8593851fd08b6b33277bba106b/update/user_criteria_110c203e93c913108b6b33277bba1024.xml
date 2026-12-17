@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="user_criteria">
+    <user_criteria action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <advanced>false</advanced>
+        <company/>
+        <department/>
+        <group name="Device Management">81dbbcc693c51b148b6b33277bba103e<sys_user_group name="Device Management">81dbbcc693c51b148b6b33277bba103e</sys_user_group>
+        </group>
+        <location/>
+        <match_all>false</match_all>
+        <name>Device Managers</name>
+        <role name="x_2312087_ai_dev_0.device_management">55f9f44293c51b148b6b33277bba10a6<sys_user_role name="x_2312087_ai_dev_0.device_management">55f9f44293c51b148b6b33277bba10a6</sys_user_role>
+        </role>
+        <script/>
+        <script_result_type/>
+        <short_description/>
+        <sys_class_name>user_criteria</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-12 18:43:37</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>110c203e93c913108b6b33277bba1024</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Device Managers</sys_name>
+        <sys_package display_value="AI Device Order Management" source="x_2312087_ai_dev_0">d7061a8593851fd08b6b33277bba106b</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="AI Device Order Management">d7061a8593851fd08b6b33277bba106b</sys_scope>
+        <sys_update_name>user_criteria_110c203e93c913108b6b33277bba1024</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-12 18:43:37</sys_updated_on>
+        <user/>
+    </user_criteria>
+    <sys_translated_text action="delete_multiple" query="documentkey=110c203e93c913108b6b33277bba1024"/>
+</record_update>

@@ -1,15 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?><database>
     <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="d6a4f0dd93859fd08b6b33277bba105b" extends="task" label="Device Request" max_length="40" name="x_2312087_ai_dev_0_device_request" type="collection">
-        <element label="Device name" mandatory="true" max_length="32" name="device_name" reference="x_2312087_ai_dev_0_ai_devices" type="reference"/>
-        <element label="Requester company" max_length="32" name="requester_company" reference="core_company" type="reference"/>
         <element label="Price" max_length="38" name="price" read_only="true" read_only_option="instance_configured" type="decimal"/>
         <element attributes="edge_encryption_enabled=true" label="Estimated delivery date" max_length="40" name="estimated_delivery_date" type="glide_date"/>
         <element attributes="edge_encryption_enabled=true" label="Warranty expiration" max_length="40" name="warranty_expiration" read_only="true" read_only_option="instance_configured" type="glide_date"/>
-        <element label="Quantity" max_length="40" name="quantity" type="integer"/>
+        <element label="Requester company" max_length="32" name="requester_company" reference="core_company" type="reference"/>
+        <element attributes="edge_encryption_enabled=true" label="Model" max_length="40" name="model" read_only="true" read_only_option="instance_configured" reference="cmdb_model" type="reference"/>
         <element label="Requester" mandatory="true" max_length="32" name="requester" reference="sys_user" type="reference"/>
         <element attributes="edge_encryption_enabled=true" label="Delivery date" max_length="40" name="delivery_date" type="glide_date"/>
-        <element label="Total cost" max_length="38" name="total_cost" type="decimal"/>
-        <element attributes="edge_encryption_enabled=true" label="Model" max_length="40" name="model" read_only="true" read_only_option="instance_configured" type="string"/>
         <element attributes="edge_encryption_enabled=true" label="Device description" max_length="300" name="device_description" read_only="true" read_only_option="instance_configured" type="string"/>
+        <element label="Device name" mandatory="true" max_length="32" name="device_name" reference="x_2312087_ai_dev_0_ai_devices" type="reference"/>
+        <element label="Total cost" max_length="38" name="total_cost" type="decimal"/>
+        <element label="Quantity" max_length="40" name="quantity" type="integer"/>
     </element>
 </database>
