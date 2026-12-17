@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="ea357cfa934d13108b6b33277bba100f" extends="sys_import_set_row" label="ai device import" max_length="40" name="x_2312087_ai_dev_0_ai_device_import" type="collection">
+        <element attributes="import_attribute_name=price" label="price" max_length="40" name="u_price" type="integer"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=manufacturer" label="manufacturer" max_length="40" name="u_manufacturer" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=device_category" label="device_category" max_length="40" name="u_device_category" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=warranty_expiration" label="warranty_expiration" max_length="40" name="u_warranty_expiration" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=name" label="name" max_length="40" name="u_name" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=short_description" label="short_description" max_length="52" name="u_short_description" type="string"/>
+    </element>
+</database>

@@ -1,0 +1,1117 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_hub_flow">
+    <sys_hub_flow action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <acls/>
+        <active>true</active>
+        <allow_high_security_roles>false</allow_high_security_roles>
+        <annotation/>
+        <attributes>browserActivatedIn=chrome,integrationActivatedIn=standalone,labelCacheCleanUpExecuted=true,timeFromCreateToActivate=429126000,viewActivatedIn=naturalLanguage</attributes>
+        <authored_on_release_version>30000</authored_on_release_version>
+        <callable_by_client_api>false</callable_by_client_api>
+        <category/>
+        <copied_from/>
+        <copied_from_name/>
+        <description/>
+        <display_name_after_preview/>
+        <flow_priority>MEDIUM</flow_priority>
+        <generation_source/>
+        <internal_name>ai_device_order_fulfillment</internal_name>
+        <label_cache>[{"name":"trigger.request_item.requested_for","label":"Trigger - Service Catalog➛Requested Item Record➛Requested for","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference","parent_table_name":"sc_req_item","column_name":"requested_for","usedInstances":{"082e1cbb-9333-49a5-9afa-57be49fa1bc3":["requester"]}},{"name":"31620a19-a727-4175-9188-3aa3a190df4f.Record.warranty_expiration","label":"2➛AI Devices Record➛Warranty expiration","reference":"","reference_display":"Warranty expiration","type":"glide_date","base_type":"glide_date","parent_table_name":"x_2312087_ai_dev_0_ai_devices","column_name":"warranty_expiration","usedInstances":{"082e1cbb-9333-49a5-9afa-57be49fa1bc3":["warranty_expiration"]}},{"name":"31620a19-a727-4175-9188-3aa3a190df4f.Record.short_description","label":"2➛AI Devices Record➛Description","reference":"","reference_display":"Description","type":"string","base_type":"string","parent_table_name":"x_2312087_ai_dev_0_ai_devices","column_name":"short_description","usedInstances":{"082e1cbb-9333-49a5-9afa-57be49fa1bc3":["device_description"]}},{"name":"31620a19-a727-4175-9188-3aa3a190df4f.Record.price","label":"2➛AI Devices Record➛Price","reference":"","reference_display":"Price","type":"decimal","base_type":"decimal","parent_table_name":"x_2312087_ai_dev_0_ai_devices","column_name":"price","usedInstances":{"082e1cbb-9333-49a5-9afa-57be49fa1bc3":["price"]}},{"name":"undefined","label":" - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record","usedInstances":{},"attributes":{}},{"name":"31620a19-a727-4175-9188-3aa3a190df4f.Record.model_id","label":"2➛AI Devices Record➛Model ID","reference":"cmdb_model","reference_display":"Product Model","type":"reference","base_type":"reference","parent_table_name":"x_2312087_ai_dev_0_ai_devices","column_name":"model_id","choices":[{"order":0.0}],"usedInstances":{"082e1cbb-9333-49a5-9afa-57be49fa1bc3":["model"]}},{"name":"31e10be6-c187-4dcb-8fa0-4482f029a007.quantity","label":"1 - Get Catalog Variables➛quantity","reference":"","reference_display":"quantity","type":"string","base_type":"string","usedInstances":{"082e1cbb-9333-49a5-9afa-57be49fa1bc3":["quantity"]},"attributes":{"catalogType":"6","catalogTypeLabel":"Single Line Text"}},{"name":"trigger.request_item","label":"Trigger - Service Catalog➛Requested Item Record","reference":"sc_req_item","reference_display":"Requested Item","type":"reference","base_type":"reference","usedInstances":{"31e10be6-c187-4dcb-8fa0-4482f029a007":["requested_item"],"c31457ee-feb3-4850-9c33-495b6898dfab":["ah_requested_item"]},"attributes":{"default_search_field":"number"}},{"name":"31e10be6-c187-4dcb-8fa0-4482f029a007.business_justification","label":"1 - Get Catalog Variables➛business_justification","reference":"","reference_display":"business_justification","type":"multi_small","base_type":"multi_small","usedInstances":{"082e1cbb-9333-49a5-9afa-57be49fa1bc3":["description"]},"attributes":{"catalogType":"2","catalogTypeLabel":"Multi Line Text"}},{"name":"31e10be6-c187-4dcb-8fa0-4482f029a007.device_name.sys_id","label":"1 - Get Catalog Variables➛device_name➛Sys ID","reference":"","reference_display":"Sys ID","type":"GUID","base_type":"GUID","parent_table_name":"x_2312087_ai_dev_0_ai_devices","column_name":"sys_id","choices":[{"order":0.0}],"usedInstances":{"31620a19-a727-4175-9188-3aa3a190df4f":[null,"conditions"]}},{"name":"31e10be6-c187-4dcb-8fa0-4482f029a007.device_name","label":"1 - Get Catalog Variables➛device_name","reference":"x_2312087_ai_dev_0_ai_devices","reference_display":"AI Devices","type":"reference","base_type":"reference","usedInstances":{"082e1cbb-9333-49a5-9afa-57be49fa1bc3":["device_name"]},"attributes":{"catalogType":"8","catalogTypeLabel":"Reference"}},{"name":"082e1cbb-9333-49a5-9afa-57be49fa1bc3.record","label":"3 - Create Record➛Device Request Record","reference":"x_2312087_ai_dev_0_device_request","reference_display":"Device Request","type":"reference","base_type":"reference","usedInstances":{"0e45cb5c-c24b-4e61-895e-f9c2246393c1":["record"],"7eafa418-a071-433d-9b21-e523cbe41d65":["record"],"49986dae-c347-4abc-b7bc-3069c8be29f8":["record"]},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"{{static.875c784a93c51b148b6b33277bba101b}}","label":"Release Management","reference":"sys_user_group","reference_display":"Group","type":"reference","base_type":"reference","usedInstances":{"0e45cb5c-c24b-4e61-895e-f9c2246393c1":["approval_conditions"]}},{"name":"0e45cb5c-c24b-4e61-895e-f9c2246393c1.approval_state","label":"4 - Ask For Approval➛Approval State","reference_display":"Approval State","type":"choice","base_type":"choice","choices":[{"label":"-- None --","value":"","order":0.0},{"label":"Not Yet Requested","value":"not requested","order":1.0},{"label":"Requested","value":"requested","order":2.0},{"label":"Approved","value":"approved","order":3.0},{"label":"Rejected","value":"rejected","order":4.0},{"label":"Cancelled","value":"cancelled","order":5.0},{"label":"No Longer Required","value":"not_required","order":6.0},{"label":"Skipped","value":"skipped","order":7.0}],"usedInstances":{"238b5cf4-9e91-4e6a-ae77-41034d85ed61":["condition"]},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}}]</label_cache>
+        <master_snapshot>157820fe938913108b6b33277bba1069</master_snapshot>
+        <master_snapshot_digest/>
+        <name>AI Device Order Fulfillment</name>
+        <natlang/>
+        <outputs/>
+        <pre_compiled>false</pre_compiled>
+        <remote_trigger_id>e97860fe938913108b6b33277bba101c</remote_trigger_id>
+        <run_as>system</run_as>
+        <run_with_roles/>
+        <sc_callable>false</sc_callable>
+        <show_draft_actions>false</show_draft_actions>
+        <show_triggered_flows>false</show_triggered_flows>
+        <status>published</status>
+        <substatus/>
+        <sys_class_name>sys_hub_flow</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-12 16:14:44</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>1e5a44fa930513108b6b33277bba1074</sys_id>
+        <sys_mod_count>53</sys_mod_count>
+        <sys_name>AI Device Order Fulfillment</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="AI Device Order Management" source="x_2312087_ai_dev_0">d7061a8593851fd08b6b33277bba106b</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="AI Device Order Management">d7061a8593851fd08b6b33277bba106b</sys_scope>
+        <sys_update_name>sys_hub_flow_1e5a44fa930513108b6b33277bba1074</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-17 15:26:54</sys_updated_on>
+        <type>flow</type>
+        <updation_source/>
+        <version>2</version>
+        <version_record>be5fe59493d557508b6b33277bba1077</version_record>
+    </sys_hub_flow>
+    <sys_translated_text action="delete_multiple" query="documentkey=1e5a44fa930513108b6b33277bba1074"/>
+    <sys_variable_value action="delete_multiple" query="document_key=1e5a44fa930513108b6b33277bba1074"/>
+    <sys_flow_catalog_trigger action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <catalog_item/>
+        <name/>
+        <published_version/>
+        <run_flow_in/>
+        <sys_class_name>sys_flow_catalog_trigger</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-12 18:26:18</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>e97860fe938913108b6b33277bba101c</sys_id>
+        <sys_mod_count>5</sys_mod_count>
+        <sys_overrides/>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-16 17:05:32</sys_updated_on>
+        <trigger_definition/>
+    </sys_flow_catalog_trigger>
+    <sys_trigger_runner_mapping action="delete_multiple" query="identifier=1e5a44fa930513108b6b33277bba1074"/>
+    <sys_hub_flow_stage action="delete_multiple" query="flow=1e5a44fa930513108b6b33277bba1074"/>
+    <sys_flow_cat_variable_model action="delete_multiple" query="id=1e5a44fa930513108b6b33277bba1074^sys_idNOT INd25ac4fa930513108b6b33277bba10e8"/>
+    <sys_flow_cat_variable_model action="INSERT_OR_UPDATE">
+        <id>1e5a44fa930513108b6b33277bba1074</id>
+        <name>AI Device Order Fulfillment</name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-12 16:14:44</sys_created_on>
+        <sys_id>d25ac4fa930513108b6b33277bba10e8</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-12 16:14:44</sys_updated_on>
+    </sys_flow_cat_variable_model>
+    <sys_flow_cat_variable action="delete_multiple" query="flow_catalog_model=d25ac4fa930513108b6b33277bba10e8"/>
+    <sys_hub_flow_input action="delete_multiple" query="model=1e5a44fa930513108b6b33277bba1074^sys_idNOT IN8daa483e930513108b6b33277bba10e8,d1aa883e930513108b6b33277bba1055"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>default_search_field=number,element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=reference,uiTypeLabel=Reference</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>request_item</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="Reference">reference</internal_type>
+        <label>Request Item</label>
+        <mandatory>true</mandatory>
+        <max_length>32</max_length>
+        <model display_value="AI Device Order Fulfillment">1e5a44fa930513108b6b33277bba1074</model>
+        <model_id>1e5a44fa930513108b6b33277bba1074</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_input_1e5a44fa930513108b6b33277bba1074</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference display_value="" name="sc_req_item">sc_req_item</reference>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-12 16:16:02</sys_created_on>
+        <sys_id>8daa483e930513108b6b33277bba10e8</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="AI Device Order Management">d7061a8593851fd08b6b33277bba106b</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-12 18:26:15</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=8daa483e930513108b6b33277bba10e8"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,test_input_hidden=true,uiType=table_name,uiTypeLabel=Table Name</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value>sc_req_item</default_value>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>table_name</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">table_name</internal_type>
+        <label>Table Name</label>
+        <mandatory>false</mandatory>
+        <max_length>40</max_length>
+        <model display_value="AI Device Order Fulfillment">1e5a44fa930513108b6b33277bba1074</model>
+        <model_id>1e5a44fa930513108b6b33277bba1074</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_input_1e5a44fa930513108b6b33277bba1074</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-12 16:16:02</sys_created_on>
+        <sys_id>d1aa883e930513108b6b33277bba1055</sys_id>
+        <sys_mod_count>13</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="AI Device Order Management">d7061a8593851fd08b6b33277bba106b</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-17 15:26:49</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=d1aa883e930513108b6b33277bba1055"/>
+    <sys_hub_flow_output action="delete_multiple" query="model=1e5a44fa930513108b6b33277bba1074"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=1e5a44fa930513108b6b33277bba1074"/>
+    <sys_hub_trigger_instance_v2 action="delete_multiple" query="flow=1e5a44fa930513108b6b33277bba1074^sys_idNOT IN7caac43e930513108b6b33277bba10ba"/>
+    <sys_hub_trigger_instance_v2 action="INSERT_OR_UPDATE">
+        <comment/>
+        <display_text/>
+        <flow display_value="AI Device Order Fulfillment">1e5a44fa930513108b6b33277bba1074</flow>
+        <generation_source/>
+        <name>Service Catalog</name>
+        <published_version/>
+        <remote_sys_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-12 16:16:00</sys_created_on>
+        <sys_id>7caac43e930513108b6b33277bba10ba</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-16 15:11:51</sys_updated_on>
+        <trigger_definition display_value="Service Catalog">c43a1011c36813002841b63b12d3ae15</trigger_definition>
+        <trigger_inputs>H4sIAAAAAAAA/61T22obMRD9FaOnFlzYtZu43rdSCBjSBuI0LyEssjRai2qljaTdxDX5987sxXbSbSmkb6O5nTMzR3d7ZvgGDMvYdW0nF8Y9TlaWTZm2Ebzl5mZXAQbF1mkB6O+MSx0iy+72TK3hoQaLoexDOmXqlpua8jdc/Ci8q63EGnV5AqEIQtvJMWPyToLitYnvKXdV8oI6kL0GAyKCZJniJgB6vofT11cdgrZF73ie/pmPch7+zudlxhtY3E9Zya3k0fndMcm78gbKyvAIB6fzEjzL0iSZsoaIrndhJTtUy0vC97XNiWGu6ShNPw2aUgdstrs9esRWG+nB4l2QQsU9dojUf/8qpAniPFkmYjFbLhazZD5PEnW2UUIJsfiUJufp2RIbjgtjlFh8pZLTyeApgpUnC/t9Ox64vLLm6Nii/LqptmCqzir5U9A/EeZjQhUKfHdnih2eeb+XYSXEJ7RKNf+uwWZMxP1ICalsrNcL/TRjshuWQgrp0b78f4LpmwnOiGC3uqsqaoeyYXM6Mt8Yqgm70J3eg8CSPHpdFFiIRc7Upf02ppCe/Yle64DXgoq0QccePsp66x6vh3NeaNtS6oPGCW4OLx4ReVNH2t+ecdlwrCBtR48Yz60q8oeaKtofM2Dl7USUEITXVfwsom7g8H1/AVojay8TBQAA</trigger_inputs>
+        <trigger_outputs/>
+        <trigger_type>service_catalog</trigger_type>
+        <updation_source/>
+    </sys_hub_trigger_instance_v2>
+    <sys_hub_action_instance_v2 action="delete_multiple" query="flow=1e5a44fa930513108b6b33277bba1074^sys_idNOT IN19bee11493d557508b6b33277bba1001,1fedccf6934513108b6b33277bba109b,609b007e93c113108b6b33277bba106b,8fdbf04c93d553508b6b33277bba100b,c9c4c23b9341df108b6b33277bba1076,db1b6404931553508b6b33277bba10e7,e03d4876934513108b6b33277bba1026"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent display_value="Update Record">baf174c8c3c232002841b63b12d3aee4</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>f9d01dd2c31332002841b63b12d3aea1</compiled_snapshot>
+        <display_text/>
+        <flow display_value="AI Device Order Fulfillment">1e5a44fa930513108b6b33277bba1074</flow>
+        <generation_source/>
+        <order>6</order>
+        <parent_ui_id>238b5cf4-9e91-4e6a-ae77-41034d85ed61</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-17 15:24:06</sys_created_on>
+        <sys_id>19bee11493d557508b6b33277bba1001</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_scope display_value="AI Device Order Management">d7061a8593851fd08b6b33277bba106b</sys_scope>
+        <sys_updated_by>system</sys_updated_by>
+        <sys_updated_on>2026-12-17 15:31:01</sys_updated_on>
+        <ui_id>49986dae-c347-4abc-b7bc-3069c8be29f8</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+VVTW/iMBD9K8hnQPmAFrhVRZVW6rYSXfXSraKJPSmWnI/aDoVF/PedJE5AUHXpoYdqOSA842e/N3mPPG2ZFGzGRig8f+pf8NAPw8DzgsnIjy/C2A9ECIg+67MMUqSdGnmuBa1XoMqqsN16kwB9HseDaRiGg9EUxoMpJDAYX8Y4mibgxzwcNrjdjpBCmkLB5tEdQBW+lEpozNjs6bnPCtB0l0XNZtuj1rlkFcSoaOuiZXvM3m6Kai1yXqaY2Ui2xVuHnLtO78ecOgSq6Phen+HaYiaQiCSgDPZZCpkAm+sNm1ldUkEjiPtMbbodS5nZRugSVdH8SmFt5B/iMPIqRIKkkbtxdMvIjaopJ3Ow8EB3cFvqbnK55Gia6QhMoFT2+rDWbLgvrMyzBmIhVi06V2Wa3TWzYd0BB0+mNEQCi0pxpaERmDws87dFS/JGZvVwnFiVc1DdCqzVMi5tRWfLUGE97RSKQmYvUaHzlazBRCUdvihaDBOVv9GdRr5kQ+AV7yHNF4Y3VJ/X5UfQshLxk44h8K7PzMZcKzBmL4VmGL2WFZNGmJMQ1VOoRxDVnqjAXMvCXtFVK3TEd30XjHj8kdf4dG+tgzP34VhHQegH3uQyAkmaVpFXfdMDiTS+lmjsaRzmdb+36PqfC8cZhNtw/KqN8L4Al4+T2u0htnfXNFw6xl+Qjsl3SocT9O3j8a9QeMGHf8AHnqpzYA4CYSxY/F16XiiCU+8fdT/n/DNYtc6/kaiEeYdma3tMiZbFqKF9ZH3X7D26Zvdy+AL/+xde/flGKfhv3hHPfwEAlWqTPgkAAA==</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=19bee11493d557508b6b33277bba1001"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Create Catalog Task">af51fd0e73141300612c273ffff6a785</action_type>
+        <action_type_parent display_value="Create Catalog Task">f597c41073081300612c273ffff6a767</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>af51fd0e73141300612c273ffff6a785</compiled_snapshot>
+        <display_text/>
+        <flow display_value="AI Device Order Fulfillment">1e5a44fa930513108b6b33277bba1074</flow>
+        <generation_source/>
+        <order>7</order>
+        <parent_ui_id>238b5cf4-9e91-4e6a-ae77-41034d85ed61</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-12 16:30:22</sys_created_on>
+        <sys_id>1fedccf6934513108b6b33277bba109b</sys_id>
+        <sys_mod_count>18</sys_mod_count>
+        <sys_scope display_value="AI Device Order Management">d7061a8593851fd08b6b33277bba106b</sys_scope>
+        <sys_updated_by>system</sys_updated_by>
+        <sys_updated_on>2026-12-17 15:31:01</sys_updated_on>
+        <ui_id>c31457ee-feb3-4850-9c33-495b6898dfab</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1YW4/aOBT+KyhPWwmxgXDrvG0HIa20bVdDNftQqshJTohV51LbGTqL5r/3OLYhXCYDKoyodnki59gn37l8xz75vHJo5Nw4JB5048iFkdftdz3XHXZ7YW/kxfgbktF47LSdjKSgVia+JAEDv3puOw+ElUouQpSLryiJqCgYebzfU4QJZRGHzLn5/KXtFISjBQncuVntqI6FxEgADJd+UoBaHzSgZ3DKx0KJ92R/HbKR80jhctsOfJeQRYCAYsIEtJ2UZBGROX9cSziQ6GPGUCB5ic8JzSQaRDMJsEL/S8l3Qf9FAGNXbYgBfQ1B69aPvomcFscTIskMTYay5GZpmOQ0BKGjFEFMSiZv6zK94GMhaZ7pLZXDZnfOyjT7oOPjrA3sJ8ooJs8lshSIFQoVGOWqiUM8S/LlnXVmSrMqhkbJ8pCw9RORktOglAr2ygEGKRryU1IUNFv4Bc8faLUZIaedBcOHTszyJb5U0EXWIaHyr4N5IJ0pyieV+J5wqpx9j2ZwM76FqT0VbBQLlX1MECqoQCmnhY1Nhcp5ajviUdwyIsQmRpgc/1upoOuIGad9HV61pTL0ByJ6AOPfU9uwauQ1lTBxt6qVw7cShITIpxLSGrNWKwzWYgG8Y5ZUC56e9ql2MseOAGg5dmfhtf7U8BqQG65t6nybanc1uWFat5lpmlgbopkVjUzzettMwzpAoBbiIdLtufjqFDwHt+IZEB4mUwpMpTgr00Cz4VU4l2N+/IjnRWGcrih3fmp5o8bKHW4VqEhyLpUjlUGVlw27/uaALIEWFltLlQKRYdKSCbQieMA8dvZZdsSO01h4hC+WhTPlSWuy5Umzn4aLApOfLXaIOLNCw8LeiefdMTTs9lz3es+8X+Uwu8DZ1Fx04VZhxaqZiBprEAeCrBxd8Lws5qXretFqbrkyd27mzsSS4z3JyKIKy9xpz7WRakUwGMejMIS3Xn/QDbr9cTAMPK83GgUB6bru22o5Ou7T6Mj1B07Fq8Z64nn9ctJsp5jalB3Ior0LQ4r+S/B1Vnfuw0bZujdK0yO8C/SI4WCvR2wum4daxS2SheWL1ie95Arahr6h/PJdg2ZFKUVne3h6oZPEjUUZ9LZqcEmorPWR7j5dzR39NGIcgcES4x+NYA+SIUWQ5wxItssGBPX7tBoT1kzoX4AJ/es9Kk1eDs+GRvkfPUtfqL7a15N1yw11B9ud9c4w0x0Bhu32eNtPt0e758CePt4NLkCVA/Md4mya73a8vIJT4+enO/296nVmOxwvlr6o3n+5wW4UNJZv7QufrcoHg1Ocl0dHALE8soV1X0PSANKOZKwUSVCGX0HuMGimNK13VmVINPx/OvvpE4UKP8aWhlHcZMTPAKqYmu+A7csRKC85BtUGQLUqP68igxiWjiUGqpbxBt9vb1BDs5CVEfgphodyfPNaDbL2ZVOFqwYMuL/k+u1nJ+yXH1XsbBE8GAAA</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=1fedccf6934513108b6b33277bba109b"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Get Catalog Variables">330ba3abc31013002841b63b12d3aee8</action_type>
+        <action_type_parent display_value="Get Catalog Variables">22f0b88cc3c632002841b63b12d3aeff</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>330ba3abc31013002841b63b12d3aee8</compiled_snapshot>
+        <display_text/>
+        <flow display_value="AI Device Order Fulfillment">1e5a44fa930513108b6b33277bba1074</flow>
+        <generation_source/>
+        <order>1</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-12 16:20:05</sys_created_on>
+        <sys_id>609b007e93c113108b6b33277bba106b</sys_id>
+        <sys_mod_count>13</sys_mod_count>
+        <sys_scope display_value="AI Device Order Management">d7061a8593851fd08b6b33277bba106b</sys_scope>
+        <sys_updated_by>system</sys_updated_by>
+        <sys_updated_on>2026-12-17 15:31:01</sys_updated_on>
+        <ui_id>31e10be6-c187-4dcb-8fa0-4482f029a007</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/91V72/aMBD9VyJ/jlBCEFC+ba0qVdpWqUz9UlWW41zAmvOjtgNlqP/7zokTUspokdZq2zc4n33v3d17udsSkZAZidMgZhGLeRQGYRQEw+kojMdRHA6TiAEw4pOcZYCZCh4q0AYSKgxkGF8xWdmD7dYosViAGriUOuHpCVMSoUvJNrcuEyN8KWSiICezu3uflEzh4wYUmW33jt6KTrIYJKbOqzgTBuF5Nw2KI8jNpmziKWA9Di70xT1104sXKrHoAp/Ao4E8AYSVMqnBJxnLE2YKtSEzoyoMKGDJdS43XcZS5KahvQRZNr8y9qjFTywfDf0eghnRnCLQFmJ3Ql0Pa1yOh3fVJKUXzLA5FuemUl2DC8FBN01MIGWVNOf9WJNwXRpR5M0Vw2LZ3i5kleXfmr6R7oHeACuNkKC0rbDkHNN0vizWXd8uRV53zR3KgjPZSwWm+PJSgLQjzqssxlyfMINrFFfG4twSkJBhAZqxshT5gpaqWIn6UcSYDRYS/wxSWawRjBaLfMC4JTTAibDBJcYv6vAtU8Ky+4rP1FUKnA9NVFGWjrQdHXnyid7oc8m03nHHEdCHyiJvOuE406Zt9gpXojSfsPAKHL0nv9VVfGxz03C3nThKnK8ByhG6LBb78gpDgEk0Hp9F0zDE16bxOI6i4WQSxywMguSlzD5deRewwiF71/X2nqy617G3qvvuwHvnDfh6M7WHyvDa1ntzMPp1uqdrMvwATRqKe/EMqqZYgq4cOaobcofk+npL/gv92lofpV6h0SOzAren5kz7s6qFjKJEIjgVC3EXXGI9qqrciAxoLSwqclqUeiVg/X4mMDkupMlOFe2GtXulewYwmUA4DVI4bADheGbXEsnYDtIc1j5Eo9EUKx++MDxwAaYjPpoMzyJ+0GL2L7y0nL8S42mu94Zhta7XKvu2N60jg3TWpmWll3HFf4DZM7e5PfE+t0fO34bH/c1FTjO4cBgEwXOP+417/av29NyI0DBS/NpgF3cTwe2AuqekvoJF38uu3mQ7uH45lxVmZtgKobBKB9V+Jro025oeCFB0rZpKXUqp8I5a2c+SBG5qkq0vFpXizjcxuq+WP2d+978AoNNDdFsMAAA=</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=609b007e93c113108b6b33277bba106b"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent display_value="Update Record">baf174c8c3c232002841b63b12d3aee4</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>f9d01dd2c31332002841b63b12d3aea1</compiled_snapshot>
+        <display_text/>
+        <flow display_value="AI Device Order Fulfillment">1e5a44fa930513108b6b33277bba1074</flow>
+        <generation_source/>
+        <order>9</order>
+        <parent_ui_id>54785de5-638d-48fd-b13b-633823cb2936</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-16 17:03:28</sys_created_on>
+        <sys_id>8fdbf04c93d553508b6b33277bba100b</sys_id>
+        <sys_mod_count>6</sys_mod_count>
+        <sys_scope display_value="AI Device Order Management">d7061a8593851fd08b6b33277bba106b</sys_scope>
+        <sys_updated_by>system</sys_updated_by>
+        <sys_updated_on>2026-12-17 15:31:01</sys_updated_on>
+        <ui_id>7eafa418-a071-433d-9b21-e523cbe41d65</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+VVTU/jMBD9K5XPbRUnLbS9ISqklViQYMWFRdHEnlBLzge2U+hW/e87SZy0KoiFAwe0PVT1jJ/93su85n7LlGQLNkEZ8Dk/ERGPojAIwtmEJydRwkMZASJnQ5ZDhrTToCiMpPUadFUXtttgFiIXSTKaR1E0msxhOppDCqPpaYKTeQo8EdG4xe12hJTKlho2d/4AqoiV0tJgzhb3D0NWgqG7HBq22B61PkpWQ4Katt50bI/Zu01Zr2UhqgxzF6uueOmRS98Z/FhSh0A1HR4MGb44zCUSkRS0xSHLIJfgCrNhC2cqKhgEeZ3rTb9jpXLXCl2hLttfGbxY9Yc4TIIakSJpFN6Ofhl7q9pyugQHt3SHcJXpnSuUQNu6IzGFSrvzw1q74bp0qshbiINEd+hCV1l+1XrD+gMOnkxliQSWteJaQyswvV0VzzcdyQuVN+Z4sboQoPsVOGdUUrmazpahxsbtDMpS5Y9xaYq1asBEJRs/alqMU108051WPeZjEDXvMfkL4wuqL5vyHRhVi/hJxxB4N2R2Y881WLuXQh7GT1XNpBXmJcSNC40FcTMTNVgYVbozumqNnvhu6IORTN+bNTHfj9bBmftwvMRhxMNgdhqDIk3rOKi/6YHEBp8qtO51HJZNf3DT9z8Xjg8Q7sLxqxmEtwX4fLyqXR5iB1dtw6dj+gXpmH2ndHhB3z4e/wpFEL77B3wwU00O7EEgrAOHv6sgiCTnr4f/uP252f8Ar272LxRqad8g2g0+ZsTLYdwSPxp+3xzc+Wb/eviCBPCToPl8oxz8N2+Jh7+1M36YQAkAAA==</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=8fdbf04c93d553508b6b33277bba100b"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Look Up Record">9d09f99587003300663ca1bb36cb0ba3</action_type>
+        <action_type_parent/>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>9d09f99587003300663ca1bb36cb0ba3</compiled_snapshot>
+        <display_text/>
+        <flow display_value="AI Device Order Fulfillment">1e5a44fa930513108b6b33277bba1074</flow>
+        <generation_source/>
+        <order>2</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-16 03:43:31</sys_created_on>
+        <sys_id>c9c4c23b9341df108b6b33277bba1076</sys_id>
+        <sys_mod_count>11</sys_mod_count>
+        <sys_scope display_value="AI Device Order Management">d7061a8593851fd08b6b33277bba106b</sys_scope>
+        <sys_updated_by>system</sys_updated_by>
+        <sys_updated_on>2026-12-17 15:31:01</sys_updated_on>
+        <ui_id>31620a19-a727-4175-9188-3aa3a190df4f</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+VX32/iOBD+V6I8A+cQINC3VRFSpb2ttO31ZXdlObFTrDNJ1nZoKer/fuPECRykQK6w6uqeIONfM99833j8be1y6l65Q4om8WQyHAcI+T5Co5EfES8M/VEUojD03I6bkAWDmSqVGutVxsC0JCKvbURFYKJcZYKsHuwIcXTqvIA9mnNBJUvcq28/Om5GJOymmXSv1jtDp7ojSMgETL2Ds5370p8GF4ufKzgj5VH1/dkuva6MqaTGFb/jsmfNEsrAh5gIxTrugiSU6FSuaotkhN4mYmOY80TDbrDPnIms/Lcgz4q/wMl+36yIGcQXsXKs/sQWrNIcT4kmd1rmkc6lnVq6rQCZdR1wDWkD+jYQ9NrZzH8x88nufMq2F3ivgDxlMcmFvv5vZ3ptz+ybM8sAbzPNU8i/65sMkVBU4aciXyRfyqy6tYcPDbQrR6ZvsC9XADbLTGpNrmzi4rt5+vS1ysaMJ4VfdlCkERH1F9Fa8jDXBpe1G1MccyYo5ongiTkJ0maIxARbwAl4QbKMJ484k+mSF7tCLIveo4CPXizSJ4MFf0x6JDKR94BipDcD+7QwPxDJDQp/wjawuGMOnMNSex5WkeSZxk+cPjK9Ob2aRVP9RMTfTeOWcbhKVBGe+9px1UpdC6LUBmygKf6ZGwxK6C16uEhUsaTw4hNEsGQWKMOBQsDeQQETuiPWMtFbfNmvJK1ryAkuVCjcGkY64eotr2wRKXNezPh3IZmZAedLOVDR+wLFZIzOU0yaxL4vxlZa3BeZId07NHZBKTVpt70ESmyO6WBy8CKbbBjHY7wAPHkmGJYsAhYpTCTDcZonFJfBbQnEgB1zqbSdvC+YrwxSnzgpsMvRc+YUs516dksxHY+jEtNN7FSB2NOUA4E4RSBOHUi7sNtc44MLKG9wJuVtrsgZ4aLIi9Is20oskzKVb1zlR1J6gBsn3vMnOuWd1an3NwJNYmhsCI74euY24TIl7PyXdcRIOOiTUeB7HkIeogEaB4E3HoXxiASDeKNWjFUSQX8BO8dAFdgeV9So8oz2K1HZZLQtOSd4VVFwmibfc4T6gXaMW5Bfp3LruOO2tIRpKhhJdmrLPdwNf8ys/5avww9cX37Jzf5eXeT8fhfz0tSI+qUagZz/lfCfObsxZBsz1B97NOqOAy/oDmI66k4oGXbJJBwGPmXRIL5Em0yHB3vUrfYgShPKTVxq+1W1UphTQ32frte+xzwUslE38sYQA43C7jgmqDsYjPsx6k8IQkGPsiUwoWhie+Xy19d9xZ5v43aaPwGPSvPX24A0gVS1DLu2z00bVBfbRaSNfidxf8i2/ULdOT3Y1ZLBhlnldhvlPeO+7/XhQsKEQyRLjOyfIi17evp040zrsZaSOO5jJYl76+SOz1YIxWfT67VYtvN6Rf/31+vH7P3AIS6AK7hMpkpzWUC5xJHIVTEgSaLss+l899WPfwCMIV2YKBYAAA==</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=c9c4c23b9341df108b6b33277bba1076"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Ask For Approval">f8f2e9920b10030085c083eb37673abd</action_type>
+        <action_type_parent display_value="Ask For Approval">bae0a1120b10030085c083eb37673a92</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>f8f2e9920b10030085c083eb37673abd</compiled_snapshot>
+        <display_text/>
+        <flow display_value="AI Device Order Fulfillment">1e5a44fa930513108b6b33277bba1074</flow>
+        <generation_source/>
+        <order>4</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-16 15:50:18</sys_created_on>
+        <sys_id>db1b6404931553508b6b33277bba10e7</sys_id>
+        <sys_mod_count>7</sys_mod_count>
+        <sys_scope display_value="AI Device Order Management">d7061a8593851fd08b6b33277bba106b</sys_scope>
+        <sys_updated_by>system</sys_updated_by>
+        <sys_updated_on>2026-12-17 15:31:01</sys_updated_on>
+        <ui_id>0e45cb5c-c24b-4e61-895e-f9c2246393c1</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+2YTW/bOBCG/0qgs+2lviXfghoputhtgSTbSxwIFEXFXNCSKlJpvIL/e0ci9VG7ce2tcwjSixHOcKh3RvOQYu5qgyXG3PCD1KJhaKHYRMhGKHAJCmwa277n25ggY2JkeE1hZklJXiYwfsS8agx1jQKLmiSOp6Ft21MnxO40xCmeun5MnTDFZkzsmYrbbiEyYaLgePNZLwAWsmI8KWlmzO/uJ0aBS3iWpKUxr3dcx4rlOKYcpl53anfVy03RjJOcVGuayYh1xr905EJ7Lj4swANBjRw0MeiTpFlCQUeKuaATY42zBMu83BhzWVZgKClOPmV8089YsUyqPFeUF+qvNX4S7D+QYFtNREohRaKr0Q8jXSllThdY4ht4BpFV2RcuZ4QKVZyEprji8t3YpiZ8KiTLMxUiccy76JxX6+yjKo3RLzB6MZUAEbRoMm5yUAmmN6v863Un8oplbW10sjwnmPcjLGXJ4ko2cmqDctoWe42LgmUPUVHmj6wNBinr2QOHwSzl+Vd4pmAP2QyTRvcM6otnV2BftObPuGRNEn/DMhC8nRhiI95xLMSQCtQw+lI1SlRiOoWorYIqQRNHSlbIS3jKI9WatxONREwOdhkZmkotNxDxFFm2aaHAjzCDTB4j1PzCa4hK+qWiQu4zsGj9F9e9/zQijtDaEXGrxe5o1zy0w6j1fY9DG3bxUTk0DeZhGrRlwEF1z0EaAvSKaNAJvnocfkYCdTzbhR8/tZFpmSigXhCQEGESeJ7r2EM3gQLIAXNodCxg7YGJM2z7R8jomvxS6wCgtI5nBerGF/Bisoedpr/pjLrhrRMb/pj93/TeUstX7Han3sqyV/GXYaN53D8Zg032Q9NRnhV7IQqSaZKieOoEtjvFhKIp9UyXuolHXNN+AZ6QeWi3ToIftGvKKB9/dHWOfaxGntPwOkLVHl5XWtZzcjVc7fBHp0obv3OqvARkAUKvibK39JlFDrYdHR0u/+ZVmR1gIVox0fbIs0yMZpzGxhEiOzb+VCp30dgV/3/IsH+T8ZbIcNyDTTf6iO/7m+RZwhrFYsSH2q2puMw27+/qWkgsGZkFvkv8wMGhDadcbDpB7MW2bfl+HGMTmfF2e78P0q8sdRpxRyTf3/ErTsXPiqF5G77/dNCYueGrUTs1d875b/2vDLu3ctMhB7suDYcuSyooEJbja3+9NJTspTFfGlme0aUxWRrNrKhps9YMM0Bc72ht9VaNqxLrcHM0HGITvBHtTEFWNIEeba3fWaIWCm0/x//ajqhIx+GiohcLVZL9InXXrE6nqgrbO/du9IR2pT9u2fj8c1/g/HN+Y3iOS1XUXzvgcIP98Ixs3n8DpgtyW6QWAAA=</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=db1b6404931553508b6b33277bba10e7"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Create Record">2de05916c31332002841b63b12d3aee1</action_type>
+        <action_type_parent display_value="Create Record">02f0b88cc3c632002841b63b12d3aeff</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>2de05916c31332002841b63b12d3aee1</compiled_snapshot>
+        <display_text/>
+        <flow display_value="AI Device Order Fulfillment">1e5a44fa930513108b6b33277bba1074</flow>
+        <generation_source/>
+        <order>3</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-12 16:27:11</sys_created_on>
+        <sys_id>e03d4876934513108b6b33277bba1026</sys_id>
+        <sys_mod_count>16</sys_mod_count>
+        <sys_scope display_value="AI Device Order Management">d7061a8593851fd08b6b33277bba106b</sys_scope>
+        <sys_updated_by>system</sys_updated_by>
+        <sys_updated_on>2026-12-17 15:31:01</sys_updated_on>
+        <ui_id>082e1cbb-9333-49a5-9afa-57be49fa1bc3</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1VTU/jMBD9KyjnNnKS0qa9rUCcWJAAcWF3rUk8ab1yPrCd0m7V/74TJ2krtmgBcUGip3rG73Xe6D33YeNJ4c28sUA2nQbjNAqiKGQsjEdBMo6SIBQRYJB4A6+AHOnmElSNhs7uCxUELmWKvGn/qBmLxGYTBRiwBMfDNIgnw5FIk2GcARuORnGYsXAKjE38A9x2+0ugSbWsrCyLN7EktZEFGsN/18bKTKbQUBDhYw2FlXb9JrYeRPi8FKj24HHIIJgOYRISOJicDqdBHA8jgIjKTGSjzL/BtNTCd0AuBXFUmhS+h8MB3Vbcjo4u5/VsZlFqe0hCzE+gNWldc1xVUsN7qY/QELnGR/KIRd1TWi3nc9R+1+DSYt4fUPCs1NstWUpIUylY338568tZH+usdCGV0Fh4s4efA68CTd4gFm+2edZ67WuoIEFFVy8kKmGOPI92XTVnGocsbZG3z2Vbv+zAd13z5L5rkvBmqGDg4cpiIZCmyUAZHHg5FAJsqdfezOqaChpBXBdqvbuxkIUlUqJZoKrabzmsjPxDgwRj5j4NLkOSm2J7Y3fkXfracnYOFm7pl1Jb6+5quijJM6ZdlMAMamXPDmvthWvnhBZiIVE9ulR1Xly1a/J2BH3YqVKbxpBVo7tR0srMbhfl000/5IUs3IY6yapMQe1OYMkNSW2bcTYeKsyJh+dQVbKY80qXS+nANEruzxUd/EyVT41/5bzwIW3m9mnL4F9Q/dyV70HLRsR3oiHwduCZtTlTYMxeCu2QU8BVL6yTwN0W3ArcY+TALinf6KeW2A2+HfR/wgGy0xdth6O9yw4493/EKx5GQcjiCQdJmpac8S7lXR7+fWHPXf/kZtd/Y07+P3CfkztnhOMC+qg8r10eYk+u2kYXEfbxEYk/Uzg6QZ8+HS9l4udf7tKtoJoKAAA=</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=e03d4876934513108b6b33277bba1026"/>
+    <sys_hub_sub_flow_instance_v2 action="delete_multiple" query="flow=1e5a44fa930513108b6b33277bba1074"/>
+    <sys_hub_flow_logic_instance_v2 action="delete_multiple" query="flow=1e5a44fa930513108b6b33277bba1074^sys_idNOT IN307c2cc4931553508b6b33277bba10c4,bfcbfc0c93d553508b6b33277bba1046"/>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">071e248c931553508b6b33277bba10a5</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="AI Device Order Fulfillment">1e5a44fa930513108b6b33277bba1074</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="If">af4e1945c3e232002841b63b12d3ae3e</logic_definition>
+        <order>5</order>
+        <outputs_assigned/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-16 15:56:09</sys_created_on>
+        <sys_id>307c2cc4931553508b6b33277bba10c4</sys_id>
+        <sys_mod_count>8</sys_mod_count>
+        <sys_scope display_value="AI Device Order Management">d7061a8593851fd08b6b33277bba106b</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-17 15:26:50</sys_updated_on>
+        <ui_id>238b5cf4-9e91-4e6a-ae77-41034d85ed61</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1VTW/bMAz9K4XPSSBbdtL0FmwoUKBbgaXoZSsMWqYTobLkSXLbLMh/H+WPttgSDBt63M16FPkeKT54H5nWN613t2blnNzo6OLr/SSSOmD0vY8qZZ6uzUaKK+08aIHrnbsqo4uIs4VIhEiXPM4ynrHzYl5wniwWRQExE2k0iTTUSDeF0aX00ui8AybRI6g2BFbu4awy9mzVNNYQSKFSukbB7u70DbGVqrQ4KG3AUk2PNrrY/xLyuwZzBQUqKrT2VuoNpcugvWJQxUsRC57MecJYcp7GxZwXcVJyQOB0b0z8MIo/u+6Q010FPsLdyGRsGWTFbBLhs0ddIlFXoBxOohp0Cd7Y3QtiEcobrV6BrdSeylGhLaqm/6rh2ckfxJJkWUipkLoV2AdfjvkwxB4WWyMF3jRBao94KNSQI4xqa/257yiMHytolR/HT0jrqB42QX7QM4ir1lvz9GUkvJS6a3UIKiPopcYTeBpI0Xp04YlQYU2F8hqahsaUh2eVXTJpqWcbRYdZ2DkiDfs4AxGEz2haMLsk/GMH34GVoYtPVIaSe5kFOCnybnepnLfUwqEbS/69DYL6BodW8n4adMEJKxu/Ip5HHFQfJu+7+G92fr9nmGaiyMRUJGkxTXEeT8+XGU6rpUiSdM6XXMQzGBY+J26Ph8O3ljFe9ijt0W9Gea+y7+GuJWRVFrPsuLvS+TF3HR/aCUslf7BUePq/dhRj7L+l3lpKury3xtBbR/7PjroPFugZXL9BJQrpSMhtwK7GP04I7GgVgu9eoSdjH0ILr9jhJ2CEnNe7BgAA</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">545cbc8c93d553508b6b33277bba1032</block>
+        <comment/>
+        <connected_to>238b5cf4-9e91-4e6a-ae77-41034d85ed61</connected_to>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="AI Device Order Fulfillment">1e5a44fa930513108b6b33277bba1074</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="Else">1f781bf3c32232002841b63b12d3aee6</logic_definition>
+        <order>8</order>
+        <outputs_assigned/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-16 17:03:14</sys_created_on>
+        <sys_id>bfcbfc0c93d553508b6b33277bba1046</sys_id>
+        <sys_mod_count>7</sys_mod_count>
+        <sys_scope display_value="AI Device Order Management">d7061a8593851fd08b6b33277bba106b</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-17 15:26:50</sys_updated_on>
+        <ui_id>54785de5-638d-48fd-b13b-633823cb2936</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/6tWyi8tKSgtKQ7JdywuzkzPU7KKjtVRyswDiUHYZYlFmYlJOalQbkpqcmZxZn5eCEjME0ldSmVeYm5mMrJQeX5RdlpOfjlCrBYAD1ouqHEAAAA=</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_pill_compound action="delete_multiple" query="attached_to=1e5a44fa930513108b6b33277bba1074"/>
+    <sys_hub_flow_variable action="delete_multiple" query="model=1e5a44fa930513108b6b33277bba1074"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_variable_1e5a44fa930513108b6b33277bba1074"/>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>table_name</element>
+        <help/>
+        <hint/>
+        <label>Table Name</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_1e5a44fa930513108b6b33277bba1074</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-12 16:16:02</sys_created_on>
+        <sys_id>51aa883e930513108b6b33277bba1068</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="AI Device Order Management" source="x_2312087_ai_dev_0">d7061a8593851fd08b6b33277bba106b</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="AI Device Order Management">d7061a8593851fd08b6b33277bba106b</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-12 16:16:02</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>request_item</element>
+        <help/>
+        <hint/>
+        <label>Request Item</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_1e5a44fa930513108b6b33277bba1074</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-12 16:16:02</sys_created_on>
+        <sys_id>5daa883e930513108b6b33277bba104d</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="AI Device Order Management" source="x_2312087_ai_dev_0">d7061a8593851fd08b6b33277bba106b</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="AI Device Order Management">d7061a8593851fd08b6b33277bba106b</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-12 16:16:02</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_input_1e5a44fa930513108b6b33277bba1074"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_output_1e5a44fa930513108b6b33277bba1074"/>
+    <sys_hub_flow_snapshot action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <acls/>
+        <active>true</active>
+        <allow_high_security_roles>false</allow_high_security_roles>
+        <annotation/>
+        <attributes>browserActivatedIn=chrome,integrationActivatedIn=standalone,labelCacheCleanUpExecuted=true,viewActivatedIn=naturalLanguage</attributes>
+        <authored_on_release_version>30000</authored_on_release_version>
+        <callable_by_client_api>false</callable_by_client_api>
+        <category/>
+        <copied_from/>
+        <copied_from_name/>
+        <description/>
+        <flow_priority>MEDIUM</flow_priority>
+        <internal_name>ai_device_order_fulfillment</internal_name>
+        <label_cache>[{"name":"trigger.request_item.requested_for","label":"Trigger - Service Catalog➛Requested Item Record➛Requested for","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference","parent_table_name":"sc_req_item","column_name":"requested_for","usedInstances":{"082e1cbb-9333-49a5-9afa-57be49fa1bc3":["requester"]}},{"name":"31620a19-a727-4175-9188-3aa3a190df4f.Record.warranty_expiration","label":"2➛AI Devices Record➛Warranty expiration","reference":"","reference_display":"Warranty expiration","type":"glide_date","base_type":"glide_date","parent_table_name":"x_2312087_ai_dev_0_ai_devices","column_name":"warranty_expiration","usedInstances":{"082e1cbb-9333-49a5-9afa-57be49fa1bc3":["warranty_expiration"]}},{"name":"31620a19-a727-4175-9188-3aa3a190df4f.Record.short_description","label":"2➛AI Devices Record➛Description","reference":"","reference_display":"Description","type":"string","base_type":"string","parent_table_name":"x_2312087_ai_dev_0_ai_devices","column_name":"short_description","usedInstances":{"082e1cbb-9333-49a5-9afa-57be49fa1bc3":["device_description"]}},{"name":"31620a19-a727-4175-9188-3aa3a190df4f.Record.price","label":"2➛AI Devices Record➛Price","reference":"","reference_display":"Price","type":"decimal","base_type":"decimal","parent_table_name":"x_2312087_ai_dev_0_ai_devices","column_name":"price","usedInstances":{"082e1cbb-9333-49a5-9afa-57be49fa1bc3":["price"]}},{"name":"undefined","label":" - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record - Update Record","usedInstances":{},"attributes":{}},{"name":"31620a19-a727-4175-9188-3aa3a190df4f.Record.model_id","label":"2➛AI Devices Record➛Model ID","reference":"cmdb_model","reference_display":"Product Model","type":"reference","base_type":"reference","parent_table_name":"x_2312087_ai_dev_0_ai_devices","column_name":"model_id","choices":[{"order":0.0}],"usedInstances":{"082e1cbb-9333-49a5-9afa-57be49fa1bc3":["model"]}},{"name":"31e10be6-c187-4dcb-8fa0-4482f029a007.quantity","label":"1 - Get Catalog Variables➛quantity","reference":"","reference_display":"quantity","type":"string","base_type":"string","usedInstances":{"082e1cbb-9333-49a5-9afa-57be49fa1bc3":["quantity"]},"attributes":{"catalogType":"6","catalogTypeLabel":"Single Line Text"}},{"name":"trigger.request_item","label":"Trigger - Service Catalog➛Requested Item Record","reference":"sc_req_item","reference_display":"Requested Item","type":"reference","base_type":"reference","usedInstances":{"31e10be6-c187-4dcb-8fa0-4482f029a007":["requested_item"],"c31457ee-feb3-4850-9c33-495b6898dfab":["ah_requested_item"]},"attributes":{"default_search_field":"number"}},{"name":"31e10be6-c187-4dcb-8fa0-4482f029a007.business_justification","label":"1 - Get Catalog Variables➛business_justification","reference":"","reference_display":"business_justification","type":"multi_small","base_type":"multi_small","usedInstances":{"082e1cbb-9333-49a5-9afa-57be49fa1bc3":["description"]},"attributes":{"catalogType":"2","catalogTypeLabel":"Multi Line Text"}},{"name":"31e10be6-c187-4dcb-8fa0-4482f029a007.device_name.sys_id","label":"1 - Get Catalog Variables➛device_name➛Sys ID","reference":"","reference_display":"Sys ID","type":"GUID","base_type":"GUID","parent_table_name":"x_2312087_ai_dev_0_ai_devices","column_name":"sys_id","choices":[{"order":0.0}],"usedInstances":{"31620a19-a727-4175-9188-3aa3a190df4f":[null,"conditions"]}},{"name":"31e10be6-c187-4dcb-8fa0-4482f029a007.device_name","label":"1 - Get Catalog Variables➛device_name","reference":"x_2312087_ai_dev_0_ai_devices","reference_display":"AI Devices","type":"reference","base_type":"reference","usedInstances":{"082e1cbb-9333-49a5-9afa-57be49fa1bc3":["device_name"]},"attributes":{"catalogType":"8","catalogTypeLabel":"Reference"}},{"name":"082e1cbb-9333-49a5-9afa-57be49fa1bc3.record","label":"3 - Create Record➛Device Request Record","reference":"x_2312087_ai_dev_0_device_request","reference_display":"Device Request","type":"reference","base_type":"reference","usedInstances":{"0e45cb5c-c24b-4e61-895e-f9c2246393c1":["record"],"7eafa418-a071-433d-9b21-e523cbe41d65":["record"],"49986dae-c347-4abc-b7bc-3069c8be29f8":["record"]},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"{{static.875c784a93c51b148b6b33277bba101b}}","label":"Release Management","reference":"sys_user_group","reference_display":"Group","type":"reference","base_type":"reference","usedInstances":{"0e45cb5c-c24b-4e61-895e-f9c2246393c1":["approval_conditions"]}},{"name":"0e45cb5c-c24b-4e61-895e-f9c2246393c1.approval_state","label":"4 - Ask For Approval➛Approval State","reference_display":"Approval State","type":"choice","base_type":"choice","choices":[{"label":"-- None --","value":"","order":0.0},{"label":"Not Yet Requested","value":"not requested","order":1.0},{"label":"Requested","value":"requested","order":2.0},{"label":"Approved","value":"approved","order":3.0},{"label":"Rejected","value":"rejected","order":4.0},{"label":"Cancelled","value":"cancelled","order":5.0},{"label":"No Longer Required","value":"not_required","order":6.0},{"label":"Skipped","value":"skipped","order":7.0}],"usedInstances":{"238b5cf4-9e91-4e6a-ae77-41034d85ed61":["condition"]},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}}]</label_cache>
+        <master>true</master>
+        <name>AI Device Order Fulfillment</name>
+        <natlang/>
+        <outputs/>
+        <parent_flow display_value="AI Device Order Fulfillment">1e5a44fa930513108b6b33277bba1074</parent_flow>
+        <remote_trigger_id/>
+        <run_as>system</run_as>
+        <run_with_roles/>
+        <sc_callable>false</sc_callable>
+        <status>published</status>
+        <sys_class_name>sys_hub_flow_snapshot</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-12 18:26:17</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>157820fe938913108b6b33277bba1069</sys_id>
+        <sys_mod_count>5</sys_mod_count>
+        <sys_name/>
+        <sys_overrides/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="AI Device Order Management">d7061a8593851fd08b6b33277bba106b</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-17 15:26:53</sys_updated_on>
+        <type>flow</type>
+        <version>2</version>
+    </sys_hub_flow_snapshot>
+    <sys_translated_text action="delete_multiple" query="documentkey=157820fe938913108b6b33277bba1069"/>
+    <sys_variable_value action="delete_multiple" query="document_key=157820fe938913108b6b33277bba1069"/>
+    <sys_hub_flow_stage action="delete_multiple" query="flow=157820fe938913108b6b33277bba1069"/>
+    <sys_flow_cat_variable_model action="delete_multiple" query="id=157820fe938913108b6b33277bba1069^sys_idNOT IN597820fe938913108b6b33277bba106c"/>
+    <sys_flow_cat_variable_model action="INSERT_OR_UPDATE">
+        <id>157820fe938913108b6b33277bba1069</id>
+        <name>AI Device Order Fulfillment</name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-12 18:26:17</sys_created_on>
+        <sys_id>597820fe938913108b6b33277bba106c</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-12 18:26:17</sys_updated_on>
+    </sys_flow_cat_variable_model>
+    <sys_flow_cat_variable action="delete_multiple" query="flow_catalog_model=597820fe938913108b6b33277bba106c"/>
+    <sys_hub_flow_input action="delete_multiple" query="model=157820fe938913108b6b33277bba1069^sys_idNOT IN197820fe938913108b6b33277bba10c6,957820fe938913108b6b33277bba107b"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>default_search_field=number,element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=reference</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>request_item</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="Reference">reference</internal_type>
+        <label>Request Item</label>
+        <mandatory>true</mandatory>
+        <max_length>32</max_length>
+        <model display_value="AI Device Order Fulfillment">157820fe938913108b6b33277bba1069</model>
+        <model_id>157820fe938913108b6b33277bba1069</model_id>
+        <model_table>sys_hub_flow_snapshot</model_table>
+        <name>var__m_sys_hub_flow_input_157820fe938913108b6b33277bba1069</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference display_value="" name="sc_req_item">sc_req_item</reference>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-12 18:26:18</sys_created_on>
+        <sys_id>197820fe938913108b6b33277bba10c6</sys_id>
+        <sys_mod_count>9</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="AI Device Order Management">d7061a8593851fd08b6b33277bba106b</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-17 15:26:52</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=197820fe938913108b6b33277bba10c6"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,test_input_hidden=true,uiType=table_name</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value>sc_req_item</default_value>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>table_name</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">table_name</internal_type>
+        <label>Table Name</label>
+        <mandatory>false</mandatory>
+        <max_length>40</max_length>
+        <model display_value="AI Device Order Fulfillment">157820fe938913108b6b33277bba1069</model>
+        <model_id>157820fe938913108b6b33277bba1069</model_id>
+        <model_table>sys_hub_flow_snapshot</model_table>
+        <name>var__m_sys_hub_flow_input_157820fe938913108b6b33277bba1069</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>true</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-12 18:26:17</sys_created_on>
+        <sys_id>957820fe938913108b6b33277bba107b</sys_id>
+        <sys_mod_count>21</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="AI Device Order Management">d7061a8593851fd08b6b33277bba106b</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-17 15:26:52</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=957820fe938913108b6b33277bba107b"/>
+    <sys_hub_flow_output action="delete_multiple" query="model=157820fe938913108b6b33277bba1069"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=157820fe938913108b6b33277bba1069"/>
+    <sys_hub_trigger_instance_v2 action="delete_multiple" query="flow=157820fe938913108b6b33277bba1069^sys_idNOT IN257820fe938913108b6b33277bba10e3"/>
+    <sys_hub_trigger_instance_v2 action="INSERT_OR_UPDATE">
+        <comment/>
+        <display_text/>
+        <flow display_value="AI Device Order Fulfillment">157820fe938913108b6b33277bba1069</flow>
+        <generation_source/>
+        <name>Service Catalog</name>
+        <published_version/>
+        <remote_sys_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-12 18:26:18</sys_created_on>
+        <sys_id>257820fe938913108b6b33277bba10e3</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-16 15:11:53</sys_updated_on>
+        <trigger_definition display_value="Service Catalog">c43a1011c36813002841b63b12d3ae15</trigger_definition>
+        <trigger_inputs>H4sIAAAAAAAA/61T22obMRD9FaOnFlzYtZu43rdSCBjSBuI0LyEssjRai2qljaTdxDX5987sxXbSbSmkb6O5nTMzR3d7ZvgGDMvYdW0nF8Y9TlaWTZm2Ebzl5mZXAQbF1mkB6O+MSx0iy+72TK3hoQaLoexDOmXqlpua8jdc/Ci8q63EGnV5AqEIQtvJMWPyToLitYnvKXdV8oI6kL0GAyKCZJniJgB6vofT11cdgrZF73ie/pmPch7+zudlxhtY3E9Zya3k0fndMcm78gbKyvAIB6fzEjzL0iSZsoaIrndhJTtUy0vC97XNiWGu6ShNPw2aUgdstrs9esRWG+nB4l2QQsU9dojUf/8qpAniPFkmYjFbLhazZD5PEnW2UUIJsfiUJufp2RIbjgtjlFh8pZLTyeApgpUnC/t9Ox64vLLm6Nii/LqptmCqzir5U9A/EeZjQhUKfHdnih2eeb+XYSXEJ7RKNf+uwWZMxP1ICalsrNcL/TRjshuWQgrp0b78f4LpmwnOiGC3uqsqaoeyYXM6Mt8Yqgm70J3eg8CSPHpdFFiIRc7Upf02ppCe/Yle64DXgoq0QccePsp66x6vh3NeaNtS6oPGCW4OLx4ReVNH2t+ecdlwrCBtR48Yz60q8oeaKtofM2Dl7USUEITXVfwsom7g8H1/AVojay8TBQAA</trigger_inputs>
+        <trigger_outputs/>
+        <trigger_type>service_catalog</trigger_type>
+        <updation_source/>
+    </sys_hub_trigger_instance_v2>
+    <sys_hub_action_instance_v2 action="delete_multiple" query="flow=157820fe938913108b6b33277bba1069^sys_idNOT IN697820fe938913108b6b33277bba10df,7d5f659493d557508b6b33277bba10c4,a97820fe938913108b6b33277bba10e1,ac522cc0939153508b6b33277bba1092,af1e648c931553508b6b33277bba10c3,c55cfc8c93d553508b6b33277bba1099,e17820fe938913108b6b33277bba10dd"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Create Record">2de05916c31332002841b63b12d3aee1</action_type>
+        <action_type_parent display_value="Create Record">02f0b88cc3c632002841b63b12d3aeff</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>2de05916c31332002841b63b12d3aee1</compiled_snapshot>
+        <display_text/>
+        <flow display_value="AI Device Order Fulfillment">157820fe938913108b6b33277bba1069</flow>
+        <generation_source/>
+        <order>3</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-12 18:26:18</sys_created_on>
+        <sys_id>697820fe938913108b6b33277bba10df</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_scope display_value="AI Device Order Management">d7061a8593851fd08b6b33277bba106b</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-16 15:41:15</sys_updated_on>
+        <ui_id>082e1cbb-9333-49a5-9afa-57be49fa1bc3</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1VTU/jMBD9KyjnNnKS0qa9rUCcWJAAcWF3rUk8ab1yPrCd0m7V/74TJ2krtmgBcUGip3rG73Xe6D33YeNJ4c28sUA2nQbjNAqiKGQsjEdBMo6SIBQRYJB4A6+AHOnmElSNhs7uCxUELmWKvGn/qBmLxGYTBRiwBMfDNIgnw5FIk2GcARuORnGYsXAKjE38A9x2+0ugSbWsrCyLN7EktZEFGsN/18bKTKbQUBDhYw2FlXb9JrYeRPi8FKj24HHIIJgOYRISOJicDqdBHA8jgIjKTGSjzL/BtNTCd0AuBXFUmhS+h8MB3Vbcjo4u5/VsZlFqe0hCzE+gNWldc1xVUsN7qY/QELnGR/KIRd1TWi3nc9R+1+DSYt4fUPCs1NstWUpIUylY338568tZH+usdCGV0Fh4s4efA68CTd4gFm+2edZ67WuoIEFFVy8kKmGOPI92XTVnGocsbZG3z2Vbv+zAd13z5L5rkvBmqGDg4cpiIZCmyUAZHHg5FAJsqdfezOqaChpBXBdqvbuxkIUlUqJZoKrabzmsjPxDgwRj5j4NLkOSm2J7Y3fkXfracnYOFm7pl1Jb6+5quijJM6ZdlMAMamXPDmvthWvnhBZiIVE9ulR1Xly1a/J2BH3YqVKbxpBVo7tR0srMbhfl000/5IUs3IY6yapMQe1OYMkNSW2bcTYeKsyJh+dQVbKY80qXS+nANEruzxUd/EyVT41/5bzwIW3m9mnL4F9Q/dyV70HLRsR3oiHwduCZtTlTYMxeCu2QU8BVL6yTwN0W3ArcY+TALinf6KeW2A2+HfR/wgGy0xdth6O9yw4493/EKx5GQcjiCQdJmpac8S7lXR7+fWHPXf/kZtd/Y07+P3CfkztnhOMC+qg8r10eYk+u2kYXEfbxEYk/Uzg6QZ8+HS9l4udf7tKtoJoKAAA=</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=697820fe938913108b6b33277bba10df"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent display_value="Update Record">baf174c8c3c232002841b63b12d3aee4</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>f9d01dd2c31332002841b63b12d3aea1</compiled_snapshot>
+        <display_text/>
+        <flow display_value="AI Device Order Fulfillment">157820fe938913108b6b33277bba1069</flow>
+        <generation_source/>
+        <order>6</order>
+        <parent_ui_id>238b5cf4-9e91-4e6a-ae77-41034d85ed61</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-17 15:26:52</sys_created_on>
+        <sys_id>7d5f659493d557508b6b33277bba10c4</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="AI Device Order Management">d7061a8593851fd08b6b33277bba106b</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-17 15:26:52</sys_updated_on>
+        <ui_id>49986dae-c347-4abc-b7bc-3069c8be29f8</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+VVTW/iMBD9K8hnQPmAFrhVRZVW6rYSXfXSraKJPSmWnI/aDoVF/PedJE5AUHXpoYdqOSA842e/N3mPPG2ZFGzGRig8f+pf8NAPw8DzgsnIjy/C2A9ECIg+67MMUqSdGnmuBa1XoMqqsN16kwB9HseDaRiGg9EUxoMpJDAYX8Y4mibgxzwcNrjdjpBCmkLB5tEdQBW+lEpozNjs6bnPCtB0l0XNZtuj1rlkFcSoaOuiZXvM3m6Kai1yXqaY2Ui2xVuHnLtO78ecOgSq6Phen+HaYiaQiCSgDPZZCpkAm+sNm1ldUkEjiPtMbbodS5nZRugSVdH8SmFt5B/iMPIqRIKkkbtxdMvIjaopJ3Ow8EB3cFvqbnK55Gia6QhMoFT2+rDWbLgvrMyzBmIhVi06V2Wa3TWzYd0BB0+mNEQCi0pxpaERmDws87dFS/JGZvVwnFiVc1DdCqzVMi5tRWfLUGE97RSKQmYvUaHzlazBRCUdvihaDBOVv9GdRr5kQ+AV7yHNF4Y3VJ/X5UfQshLxk44h8K7PzMZcKzBmL4VmGL2WFZNGmJMQ1VOoRxDVnqjAXMvCXtFVK3TEd30XjHj8kdf4dG+tgzP34VhHQegH3uQyAkmaVpFXfdMDiTS+lmjsaRzmdb+36PqfC8cZhNtw/KqN8L4Al4+T2u0htnfXNFw6xl+Qjsl3SocT9O3j8a9QeMGHf8AHnqpzYA4CYSxY/F16XiiCU+8fdT/n/DNYtc6/kaiEeYdma3tMiZbFqKF9ZH3X7D26Zvdy+AL/+xde/flGKfhv3hHPfwEAlWqTPgkAAA==</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=7d5f659493d557508b6b33277bba10c4"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Create Catalog Task">af51fd0e73141300612c273ffff6a785</action_type>
+        <action_type_parent display_value="Create Catalog Task">f597c41073081300612c273ffff6a767</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>af51fd0e73141300612c273ffff6a785</compiled_snapshot>
+        <display_text/>
+        <flow display_value="AI Device Order Fulfillment">157820fe938913108b6b33277bba1069</flow>
+        <generation_source/>
+        <order>7</order>
+        <parent_ui_id>238b5cf4-9e91-4e6a-ae77-41034d85ed61</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-12 18:26:18</sys_created_on>
+        <sys_id>a97820fe938913108b6b33277bba10e1</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_scope display_value="AI Device Order Management">d7061a8593851fd08b6b33277bba106b</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-17 15:26:53</sys_updated_on>
+        <ui_id>c31457ee-feb3-4850-9c33-495b6898dfab</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1YW4/aOBT+KyhPWwmxgXDrvG0HIa20bVdDNftQqshJTohV51LbGTqL5r/3OLYhXCYDKoyodnki59gn37l8xz75vHJo5Nw4JB5048iFkdftdz3XHXZ7YW/kxfgbktF47LSdjKSgVia+JAEDv3puOw+ElUouQpSLryiJqCgYebzfU4QJZRGHzLn5/KXtFISjBQncuVntqI6FxEgADJd+UoBaHzSgZ3DKx0KJ92R/HbKR80jhctsOfJeQRYCAYsIEtJ2UZBGROX9cSziQ6GPGUCB5ic8JzSQaRDMJsEL/S8l3Qf9FAGNXbYgBfQ1B69aPvomcFscTIskMTYay5GZpmOQ0BKGjFEFMSiZv6zK94GMhaZ7pLZXDZnfOyjT7oOPjrA3sJ8ooJs8lshSIFQoVGOWqiUM8S/LlnXVmSrMqhkbJ8pCw9RORktOglAr2ygEGKRryU1IUNFv4Bc8faLUZIaedBcOHTszyJb5U0EXWIaHyr4N5IJ0pyieV+J5wqpx9j2ZwM76FqT0VbBQLlX1MECqoQCmnhY1Nhcp5ajviUdwyIsQmRpgc/1upoOuIGad9HV61pTL0ByJ6AOPfU9uwauQ1lTBxt6qVw7cShITIpxLSGrNWKwzWYgG8Y5ZUC56e9ql2MseOAGg5dmfhtf7U8BqQG65t6nybanc1uWFat5lpmlgbopkVjUzzettMwzpAoBbiIdLtufjqFDwHt+IZEB4mUwpMpTgr00Cz4VU4l2N+/IjnRWGcrih3fmp5o8bKHW4VqEhyLpUjlUGVlw27/uaALIEWFltLlQKRYdKSCbQieMA8dvZZdsSO01h4hC+WhTPlSWuy5Umzn4aLApOfLXaIOLNCw8LeiefdMTTs9lz3es+8X+Uwu8DZ1Fx04VZhxaqZiBprEAeCrBxd8Lws5qXretFqbrkyd27mzsSS4z3JyKIKy9xpz7WRakUwGMejMIS3Xn/QDbr9cTAMPK83GgUB6bru22o5Ou7T6Mj1B07Fq8Z64nn9ctJsp5jalB3Ior0LQ4r+S/B1Vnfuw0bZujdK0yO8C/SI4WCvR2wum4daxS2SheWL1ie95Arahr6h/PJdg2ZFKUVne3h6oZPEjUUZ9LZqcEmorPWR7j5dzR39NGIcgcES4x+NYA+SIUWQ5wxItssGBPX7tBoT1kzoX4AJ/es9Kk1eDs+GRvkfPUtfqL7a15N1yw11B9ud9c4w0x0Bhu32eNtPt0e758CePt4NLkCVA/Md4mya73a8vIJT4+enO/296nVmOxwvlr6o3n+5wW4UNJZv7QufrcoHg1Ocl0dHALE8soV1X0PSANKOZKwUSVCGX0HuMGimNK13VmVINPx/OvvpE4UKP8aWhlHcZMTPAKqYmu+A7csRKC85BtUGQLUqP68igxiWjiUGqpbxBt9vb1BDs5CVEfgphodyfPNaDbL2ZVOFqwYMuL/k+u1nJ+yXH1XsbBE8GAAA</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=a97820fe938913108b6b33277bba10e1"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Look Up Record">9d09f99587003300663ca1bb36cb0ba3</action_type>
+        <action_type_parent display_value="Look Up Record">b93f42810b30030085c083eb37673a63</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>9d09f99587003300663ca1bb36cb0ba3</compiled_snapshot>
+        <display_text/>
+        <flow display_value="AI Device Order Fulfillment">157820fe938913108b6b33277bba1069</flow>
+        <generation_source/>
+        <order>2</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-16 15:11:53</sys_created_on>
+        <sys_id>ac522cc0939153508b6b33277bba1092</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="AI Device Order Management">d7061a8593851fd08b6b33277bba106b</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-16 15:11:53</sys_updated_on>
+        <ui_id>31620a19-a727-4175-9188-3aa3a190df4f</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+VX32/iOBD+V6I8A+cQINC3VRFSpb2ttO31ZXdlObFTrDNJ1nZoKer/fuPECRykQK6w6uqeIONfM99833j8be1y6l65Q4om8WQyHAcI+T5Co5EfES8M/VEUojD03I6bkAWDmSqVGutVxsC0JCKvbURFYKJcZYKsHuwIcXTqvIA9mnNBJUvcq28/Om5GJOymmXSv1jtDp7ojSMgETL2Ds5370p8GF4ufKzgj5VH1/dkuva6MqaTGFb/jsmfNEsrAh5gIxTrugiSU6FSuaotkhN4mYmOY80TDbrDPnIms/Lcgz4q/wMl+36yIGcQXsXKs/sQWrNIcT4kmd1rmkc6lnVq6rQCZdR1wDWkD+jYQ9NrZzH8x88nufMq2F3ivgDxlMcmFvv5vZ3ptz+ybM8sAbzPNU8i/65sMkVBU4aciXyRfyqy6tYcPDbQrR6ZvsC9XADbLTGpNrmzi4rt5+vS1ysaMJ4VfdlCkERH1F9Fa8jDXBpe1G1MccyYo5ongiTkJ0maIxARbwAl4QbKMJ484k+mSF7tCLIveo4CPXizSJ4MFf0x6JDKR94BipDcD+7QwPxDJDQp/wjawuGMOnMNSex5WkeSZxk+cPjK9Ob2aRVP9RMTfTeOWcbhKVBGe+9px1UpdC6LUBmygKf6ZGwxK6C16uEhUsaTw4hNEsGQWKMOBQsDeQQETuiPWMtFbfNmvJK1ryAkuVCjcGkY64eotr2wRKXNezPh3IZmZAedLOVDR+wLFZIzOU0yaxL4vxlZa3BeZId07NHZBKTVpt70ESmyO6WBy8CKbbBjHY7wAPHkmGJYsAhYpTCTDcZonFJfBbQnEgB1zqbSdvC+YrwxSnzgpsMvRc+YUs516dksxHY+jEtNN7FSB2NOUA4E4RSBOHUi7sNtc44MLKG9wJuVtrsgZ4aLIi9Is20oskzKVb1zlR1J6gBsn3vMnOuWd1an3NwJNYmhsCI74euY24TIl7PyXdcRIOOiTUeB7HkIeogEaB4E3HoXxiASDeKNWjFUSQX8BO8dAFdgeV9So8oz2K1HZZLQtOSd4VVFwmibfc4T6gXaMW5Bfp3LruOO2tIRpKhhJdmrLPdwNf8ys/5avww9cX37Jzf5eXeT8fhfz0tSI+qUagZz/lfCfObsxZBsz1B97NOqOAy/oDmI66k4oGXbJJBwGPmXRIL5Em0yHB3vUrfYgShPKTVxq+1W1UphTQ32frte+xzwUslE38sYQA43C7jgmqDsYjPsx6k8IQkGPsiUwoWhie+Xy19d9xZ5v43aaPwGPSvPX24A0gVS1DLu2z00bVBfbRaSNfidxf8i2/ULdOT3Y1ZLBhlnldhvlPeO+7/XhQsKEQyRLjOyfIi17evp040zrsZaSOO5jJYl76+SOz1YIxWfT67VYtvN6Rf/31+vH7P3AIS6AK7hMpkpzWUC5xJHIVTEgSaLss+l899WPfwCMIV2YKBYAAA==</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=ac522cc0939153508b6b33277bba1092"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Ask For Approval">f8f2e9920b10030085c083eb37673abd</action_type>
+        <action_type_parent display_value="Ask For Approval">bae0a1120b10030085c083eb37673a92</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>f8f2e9920b10030085c083eb37673abd</compiled_snapshot>
+        <display_text/>
+        <flow display_value="AI Device Order Fulfillment">157820fe938913108b6b33277bba1069</flow>
+        <generation_source/>
+        <order>4</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-16 16:03:26</sys_created_on>
+        <sys_id>af1e648c931553508b6b33277bba10c3</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="AI Device Order Management">d7061a8593851fd08b6b33277bba106b</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-16 16:03:26</sys_updated_on>
+        <ui_id>0e45cb5c-c24b-4e61-895e-f9c2246393c1</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+2YTW/bOBCG/0qgs+2lviXfghoputhtgSTbSxwIFEXFXNCSKlJpvIL/e0ci9VG7ce2tcwjSixHOcKh3RvOQYu5qgyXG3PCD1KJhaKHYRMhGKHAJCmwa277n25ggY2JkeE1hZklJXiYwfsS8agx1jQKLmiSOp6Ft21MnxO40xCmeun5MnTDFZkzsmYrbbiEyYaLgePNZLwAWsmI8KWlmzO/uJ0aBS3iWpKUxr3dcx4rlOKYcpl53anfVy03RjJOcVGuayYh1xr905EJ7Lj4swANBjRw0MeiTpFlCQUeKuaATY42zBMu83BhzWVZgKClOPmV8089YsUyqPFeUF+qvNX4S7D+QYFtNREohRaKr0Q8jXSllThdY4ht4BpFV2RcuZ4QKVZyEprji8t3YpiZ8KiTLMxUiccy76JxX6+yjKo3RLzB6MZUAEbRoMm5yUAmmN6v863Un8oplbW10sjwnmPcjLGXJ4ko2cmqDctoWe42LgmUPUVHmj6wNBinr2QOHwSzl+Vd4pmAP2QyTRvcM6otnV2BftObPuGRNEn/DMhC8nRhiI95xLMSQCtQw+lI1SlRiOoWorYIqQRNHSlbIS3jKI9WatxONREwOdhkZmkotNxDxFFm2aaHAjzCDTB4j1PzCa4hK+qWiQu4zsGj9F9e9/zQijtDaEXGrxe5o1zy0w6j1fY9DG3bxUTk0DeZhGrRlwEF1z0EaAvSKaNAJvnocfkYCdTzbhR8/tZFpmSigXhCQEGESeJ7r2EM3gQLIAXNodCxg7YGJM2z7R8jomvxS6wCgtI5nBerGF/Bisoedpr/pjLrhrRMb/pj93/TeUstX7Han3sqyV/GXYaN53D8Zg032Q9NRnhV7IQqSaZKieOoEtjvFhKIp9UyXuolHXNN+AZ6QeWi3ToIftGvKKB9/dHWOfaxGntPwOkLVHl5XWtZzcjVc7fBHp0obv3OqvARkAUKvibK39JlFDrYdHR0u/+ZVmR1gIVox0fbIs0yMZpzGxhEiOzb+VCp30dgV/3/IsH+T8ZbIcNyDTTf6iO/7m+RZwhrFYsSH2q2puMw27+/qWkgsGZkFvkv8wMGhDadcbDpB7MW2bfl+HGMTmfF2e78P0q8sdRpxRyTf3/ErTsXPiqF5G77/dNCYueGrUTs1d875b/2vDLu3ctMhB7suDYcuSyooEJbja3+9NJTspTFfGlme0aUxWRrNrKhps9YMM0Bc72ht9VaNqxLrcHM0HGITvBHtTEFWNIEeba3fWaIWCm0/x//ajqhIx+GiohcLVZL9InXXrE6nqgrbO/du9IR2pT9u2fj8c1/g/HN+Y3iOS1XUXzvgcIP98Ixs3n8DpgtyW6QWAAA=</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=af1e648c931553508b6b33277bba10c3"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent display_value="Update Record">baf174c8c3c232002841b63b12d3aee4</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>f9d01dd2c31332002841b63b12d3aea1</compiled_snapshot>
+        <display_text/>
+        <flow display_value="AI Device Order Fulfillment">157820fe938913108b6b33277bba1069</flow>
+        <generation_source/>
+        <order>9</order>
+        <parent_ui_id>54785de5-638d-48fd-b13b-633823cb2936</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-16 17:05:31</sys_created_on>
+        <sys_id>c55cfc8c93d553508b6b33277bba1099</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope display_value="AI Device Order Management">d7061a8593851fd08b6b33277bba106b</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-17 15:26:53</sys_updated_on>
+        <ui_id>7eafa418-a071-433d-9b21-e523cbe41d65</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+VVTU/jMBD9K5XPbRUnLbS9ISqklViQYMWFRdHEnlBLzge2U+hW/e87SZy0KoiFAwe0PVT1jJ/93su85n7LlGQLNkEZ8Dk/ERGPojAIwtmEJydRwkMZASJnQ5ZDhrTToCiMpPUadFUXtttgFiIXSTKaR1E0msxhOppDCqPpaYKTeQo8EdG4xe12hJTKlho2d/4AqoiV0tJgzhb3D0NWgqG7HBq22B61PkpWQ4Katt50bI/Zu01Zr2UhqgxzF6uueOmRS98Z/FhSh0A1HR4MGb44zCUSkRS0xSHLIJfgCrNhC2cqKhgEeZ3rTb9jpXLXCl2hLttfGbxY9Yc4TIIakSJpFN6Ofhl7q9pyugQHt3SHcJXpnSuUQNu6IzGFSrvzw1q74bp0qshbiINEd+hCV1l+1XrD+gMOnkxliQSWteJaQyswvV0VzzcdyQuVN+Z4sboQoPsVOGdUUrmazpahxsbtDMpS5Y9xaYq1asBEJRs/alqMU108051WPeZjEDXvMfkL4wuqL5vyHRhVi/hJxxB4N2R2Y881WLuXQh7GT1XNpBXmJcSNC40FcTMTNVgYVbozumqNnvhu6IORTN+bNTHfj9bBmftwvMRhxMNgdhqDIk3rOKi/6YHEBp8qtO51HJZNf3DT9z8Xjg8Q7sLxqxmEtwX4fLyqXR5iB1dtw6dj+gXpmH2ndHhB3z4e/wpFEL77B3wwU00O7EEgrAOHv6sgiCTnr4f/uP252f8Ar272LxRqad8g2g0+ZsTLYdwSPxp+3xzc+Wb/eviCBPCToPl8oxz8N2+Jh7+1M36YQAkAAA==</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=c55cfc8c93d553508b6b33277bba1099"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Get Catalog Variables">330ba3abc31013002841b63b12d3aee8</action_type>
+        <action_type_parent display_value="Get Catalog Variables">22f0b88cc3c632002841b63b12d3aeff</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>330ba3abc31013002841b63b12d3aee8</compiled_snapshot>
+        <display_text/>
+        <flow display_value="AI Device Order Fulfillment">157820fe938913108b6b33277bba1069</flow>
+        <generation_source/>
+        <order>1</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-12 18:26:18</sys_created_on>
+        <sys_id>e17820fe938913108b6b33277bba10dd</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="AI Device Order Management">d7061a8593851fd08b6b33277bba106b</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-12 18:26:18</sys_updated_on>
+        <ui_id>31e10be6-c187-4dcb-8fa0-4482f029a007</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/91V72/aMBD9VyJ/jlBCEFC+ba0qVdpWqUz9UlWW41zAmvOjtgNlqP/7zokTUspokdZq2zc4n33v3d17udsSkZAZidMgZhGLeRQGYRQEw+kojMdRHA6TiAEw4pOcZYCZCh4q0AYSKgxkGF8xWdmD7dYosViAGriUOuHpCVMSoUvJNrcuEyN8KWSiICezu3uflEzh4wYUmW33jt6KTrIYJKbOqzgTBuF5Nw2KI8jNpmziKWA9Di70xT1104sXKrHoAp/Ao4E8AYSVMqnBJxnLE2YKtSEzoyoMKGDJdS43XcZS5KahvQRZNr8y9qjFTywfDf0eghnRnCLQFmJ3Ql0Pa1yOh3fVJKUXzLA5FuemUl2DC8FBN01MIGWVNOf9WJNwXRpR5M0Vw2LZ3i5kleXfmr6R7oHeACuNkKC0rbDkHNN0vizWXd8uRV53zR3KgjPZSwWm+PJSgLQjzqssxlyfMINrFFfG4twSkJBhAZqxshT5gpaqWIn6UcSYDRYS/wxSWawRjBaLfMC4JTTAibDBJcYv6vAtU8Ky+4rP1FUKnA9NVFGWjrQdHXnyid7oc8m03nHHEdCHyiJvOuE406Zt9gpXojSfsPAKHL0nv9VVfGxz03C3nThKnK8ByhG6LBb78gpDgEk0Hp9F0zDE16bxOI6i4WQSxywMguSlzD5deRewwiF71/X2nqy617G3qvvuwHvnDfh6M7WHyvDa1ntzMPp1uqdrMvwATRqKe/EMqqZYgq4cOaobcofk+npL/gv92lofpV6h0SOzAren5kz7s6qFjKJEIjgVC3EXXGI9qqrciAxoLSwqclqUeiVg/X4mMDkupMlOFe2GtXulewYwmUA4DVI4bADheGbXEsnYDtIc1j5Eo9EUKx++MDxwAaYjPpoMzyJ+0GL2L7y0nL8S42mu94Zhta7XKvu2N60jg3TWpmWll3HFf4DZM7e5PfE+t0fO34bH/c1FTjO4cBgEwXOP+417/av29NyI0DBS/NpgF3cTwe2AuqekvoJF38uu3mQ7uH45lxVmZtgKobBKB9V+Jro025oeCFB0rZpKXUqp8I5a2c+SBG5qkq0vFpXizjcxuq+WP2d+978AoNNDdFsMAAA=</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=e17820fe938913108b6b33277bba10dd"/>
+    <sys_hub_sub_flow_instance_v2 action="delete_multiple" query="flow=157820fe938913108b6b33277bba1069"/>
+    <sys_hub_flow_logic_instance_v2 action="delete_multiple" query="flow=157820fe938913108b6b33277bba1069^sys_idNOT IN055cfc8c93d553508b6b33277bba10d0,671e648c931553508b6b33277bba10c5"/>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">545cbc8c93d553508b6b33277bba1032</block>
+        <comment/>
+        <connected_to>238b5cf4-9e91-4e6a-ae77-41034d85ed61</connected_to>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="AI Device Order Fulfillment">157820fe938913108b6b33277bba1069</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="Else">1f781bf3c32232002841b63b12d3aee6</logic_definition>
+        <order>8</order>
+        <outputs_assigned/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-16 17:05:31</sys_created_on>
+        <sys_id>055cfc8c93d553508b6b33277bba10d0</sys_id>
+        <sys_mod_count>6</sys_mod_count>
+        <sys_scope display_value="AI Device Order Management">d7061a8593851fd08b6b33277bba106b</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-17 15:26:53</sys_updated_on>
+        <ui_id>54785de5-638d-48fd-b13b-633823cb2936</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/6tWyi8tKSgtKQ7JdywuzkzPU7KKjtVRyswDiUHYZYlFmYlJOalQbkpqcmZxZn5eCEjME0ldSmVeYm5mMrJQeX5RdlpOfjlCrBYAD1ouqHEAAAA=</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">071e248c931553508b6b33277bba10a5</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="AI Device Order Fulfillment">157820fe938913108b6b33277bba1069</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="If">af4e1945c3e232002841b63b12d3ae3e</logic_definition>
+        <order>5</order>
+        <outputs_assigned/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-16 16:03:26</sys_created_on>
+        <sys_id>671e648c931553508b6b33277bba10c5</sys_id>
+        <sys_mod_count>7</sys_mod_count>
+        <sys_scope display_value="AI Device Order Management">d7061a8593851fd08b6b33277bba106b</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-17 15:26:53</sys_updated_on>
+        <ui_id>238b5cf4-9e91-4e6a-ae77-41034d85ed61</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1VXU/bMBT9K8jPaeXESaG8VUVISGxIA/GyoejGcVoLx85sB+iq/vdd56NFDDRV43Fv9bn2veec3KNuiWl903p3ZxbOyZUm598fIiJ1wPD3llTKPF+bleRX2nnQXNxu3FVJzgmjpzzhPJ2zOMtYRs+KWcFYcnpaFBBTnpKIaKgF3uRGl9JLo/MOiMgTqDYUFu7xpDL2ZNE01iCIpVK6RsHm/uMbfC1VacXAtAGLPb2w5Hz7piQDy4pCFc95zFkyYwmlyVkaFzNWxEnJQADDhgoKofDqcqR5ct0hH/P3mybgzlupV8P5euhyO4LGloFVTCMiXrzQpUA+FSgnIlKDLsEbu9kjVkB5o9UBWEvtsR02WgvV9L9qeHHyF45Osiw8qQSK5aIv7o/54GEPVxfgAUm13Ld2uMrXRnLheptKUUGr/PI11l+4aYLo/omHQo2vjWpr/bX3huwbjJ8MkdYhCdEEzUHEoKi6XZvnbyPLS6k7f4aiMhy/7ngCjy4WrQ98tkQoUWOjvIamQW/zsAqye4xc6ulK4WEa9hSHhh2eAg/Ep2gxTC8Rv+jge7AyqPiCbfBxT7MAJ3ne7Tu2Q5sE2UXEbdxSgXMHkehu/rMNFHvJg7i89yc84VY2foGTn8SgYxd9bnxeJWe7pSLNeJHxCU/SYpKKWTw5m2diUs15kqQzNmc8nsIQmxxne7Hb/WgpZWWP4jr+EbfPantcRueQVVlMs/czms7ey+j79hwTzOQvwQy7cHQuKaX/g/nPwZQu7+M0aOuGf2IuH0KQ+pl7r7l0SO0uYFfjv18obHDNQnoP0LOxj0HUAdv9BlhMnj1HBwAA</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_pill_compound action="delete_multiple" query="attached_to=157820fe938913108b6b33277bba1069"/>
+    <sys_hub_flow_variable action="delete_multiple" query="model=157820fe938913108b6b33277bba1069"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_variable_157820fe938913108b6b33277bba1069"/>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>table_name</element>
+        <help/>
+        <hint/>
+        <label>Table Name</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_157820fe938913108b6b33277bba1069</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-12 18:26:18</sys_created_on>
+        <sys_id>557820fe938913108b6b33277bba10a7</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="AI Device Order Management" source="x_2312087_ai_dev_0">d7061a8593851fd08b6b33277bba106b</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="AI Device Order Management">d7061a8593851fd08b6b33277bba106b</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-12 18:26:18</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>request_item</element>
+        <help/>
+        <hint/>
+        <label>Request Item</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_157820fe938913108b6b33277bba1069</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-12 18:26:18</sys_created_on>
+        <sys_id>597820fe938913108b6b33277bba10ce</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="AI Device Order Management" source="x_2312087_ai_dev_0">d7061a8593851fd08b6b33277bba106b</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="AI Device Order Management">d7061a8593851fd08b6b33277bba106b</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-12 18:26:18</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_input_157820fe938913108b6b33277bba1069"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_output_157820fe938913108b6b33277bba1069"/>
+    <sys_hub_flow action="UPDATE">
+        <sys_id>1e5a44fa930513108b6b33277bba1074</sys_id>
+        <latest_snapshot>157820fe938913108b6b33277bba1069</latest_snapshot>
+        <compiler_build>glide-brazil-08-25-2026__patch2-10-22-2026_11-03-2026_2245.zip</compiler_build>
+        <version_record/>
+    </sys_hub_flow>
+    <sys_flow_trigger_plan action="delete_multiple" query="plan_id=1e5a44fa930513108b6b33277bba1074^sys_idNOT IN6d7860fe938913108b6b33277bba101d"/>
+    <sys_flow_trigger_plan action="INSERT_OR_UPDATE">
+        <binding_strategy>com.snc.process_flow.engine.binding.RunAlways</binding_strategy>
+        <plan>{"@class":"com.snc.process_flow.engine.serialization.plan_data.ChunkingPlanData","chunk_data":{"table":"sys_flow_trigger_plan","id":"6d7860fe938913108b6b33277bba101d","name":"plan","plan_signature":null},"plan_data":"CHUNKING_PLAN"}</plan>
+        <plan_id>1e5a44fa930513108b6b33277bba1074</plan_id>
+        <snapshot>1a40b59893d557508b6b33277bba10f0</snapshot>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-12 18:26:18</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>6d7860fe938913108b6b33277bba101d</sys_id>
+        <sys_mod_count>5</sys_mod_count>
+        <sys_overrides/>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-17 15:26:53</sys_updated_on>
+        <trigger display_value="">e97860fe938913108b6b33277bba101c</trigger>
+    </sys_flow_trigger_plan>
+    <sys_flow_subflow_plan action="delete_multiple" query="plan_id=1e5a44fa930513108b6b33277bba1074"/>
+</record_update>
