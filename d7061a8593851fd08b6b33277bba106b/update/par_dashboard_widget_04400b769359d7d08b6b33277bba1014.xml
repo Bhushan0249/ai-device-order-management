@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_dashboard_widget">
+    <par_dashboard_widget action="INSERT_OR_UPDATE">
+        <canvas display_value="">bc6dbefa9319d7d08b6b33277bba10be</canvas>
+        <component display_value="Single score">d24d53f60350de7a652caf3188a46ed2</component>
+        <component_props>{"configVersion":"30.0.14","scoreSize":"auto","scoreAlignment":"center","headingPosition":"top","sparklineStyle":"area","scoreIcon":"","iconStyle":"background","showScoreDate":false,"useRelativeScoreTime":false,"showScoreUpdateTime":false,"showZero":true,"wrapElements":false,"colorConfig":{"type":"singleColor","values":[{"color":"842431cdd7500200b96d45a3ce610331","metric":"d8e4be45-7ff4-4431-ad5e-7febfdd30ed1"}]},"newReporting":false,"enableAddZerosAtApi":true,"additionalGroupByConfig":[],"dataSources":[{"isDatabaseView":false,"allowRealTime":true,"label":"Device Request","sourceType":"table","tableOrViewName":"x_2312087_ai_dev_0_device_request","filterQuery":"state=10","preferredVisualizations":["d24d53f60350de7a652caf3188a46ed2"],"id":"dGFibGV4XzIzMTIwODdfYWlfZGV2XzBfZGV2aWNlX3JlcXVlc3QxNzk4MjEzNDkwNzMz","dataCategories":["trend","group","simple"]}],"showHeader":true,"supportsTableView":true,"showTotalAggregate":false,"showSubAggregate":false,"showFirstGroupAggregate":false,"showSecondGroupAggregate":false,"hideMatrixAggregate":false,"lineClamp":1,"headerTitleAlignment":"center","wrapTitle":true,"showHeaderSeparator":false,"contextMenuActions":[],"headerTitle":"Total Cost of Delivered Devices","headingLevel":2,"showBorder":true,"bareBorder":false,"telemetry":null,"showDataPassthrough":false,"showAdditionalGroupBySelector":false,"allowAdditionalGroupByPerMetric":false,"metrics":[{"dataSource":"dGFibGV4XzIzMTIwODdfYWlfZGV2XzBfZGV2aWNlX3JlcXVlc3QxNzk4MjEzNDkwNzMz","id":"d8e4be45-7ff4-4431-ad5e-7febfdd30ed1","aggregateFunction":"SUM","axisId":"primary","aggregateField":"total_cost","numberFormat":{"customFormat":false}}],"groupBy":null,"filterPerMetric":[],"sortBy":"value","sortByOrder":"desc","trendBy":null,"showChange":false,"showChangePercentage":false,"showTarget":false,"showForecast":false,"showForecastRange":false,"showTrend":false,"showConfidenceBand":false,"showGapPercentage":false,"showSparkline":false,"showMetricLabel":false,"showThreshold":false,"showComment":false,"followFilters":true,"showFilterIcon":true,"enableRealTimeUpdate":false,"enableDrilldown":true,"enableClickAndStay":false,"showDataTable":false,"enableCustomEmptyState":false,"componentId":"593d8ba9dd26c8","emptyStateIllustration":"no-data","emptyStateHeading":"No data available.","emptyStateHeadingLevel":3,"emptyStateContent":"There are no scores available for the selected criteria. Contact your admin for more info.","emptyStateAlignment":"vertical-centered","refreshFrequency":null,"hideDevSettings":false,"configPropModifiers":{},"filterConfigurations":"@state.parFilters","showMaximumRange":false,"allowChangeDateRange":false,"showDateRangeByDefault":false,"applyDateRange":false,"numberOfPeriods":3,"showAbsolutePeriod":false,"autoAggregatePeriods":false,"scoreType":null,"showChangeFrom":false,"useCurrentDateForEnd":false,"periodOverPeriod":false,"period":"M","useDataCache":false,"cacheExpirationTime":0,"showCacheTime":true,"showExtendedErrorMessages":true,"dateFormat":"default","showRefresh":true,"showExportOptions":true,"showFilterAsSeparateSeries":false,"userInfo":"@context.session.user","colors":{}}</component_props>
+        <h>7</h>
+        <name/>
+        <required_translations>[{"comment":"","message":"Device Request","code":"PAR_DASHBOARD.bc6dbefa9319d7d08b6b33277bba10be.04400b769359d7d08b6b33277bba1014"},{"comment":"","message":"Total Cost of Delivered Devices","code":"PAR_DASHBOARD.bc6dbefa9319d7d08b6b33277bba10be.04400b769359d7d08b6b33277bba1014"},{"comment":"","message":"No data available.","code":"PAR_DASHBOARD.bc6dbefa9319d7d08b6b33277bba10be.04400b769359d7d08b6b33277bba1014"},{"comment":"","message":"There are no scores available for the selected criteria. Contact your admin for more info.","code":"PAR_DASHBOARD.bc6dbefa9319d7d08b6b33277bba10be.04400b769359d7d08b6b33277bba1014"}]</required_translations>
+        <stored_component/>
+        <sys_class_name>par_dashboard_widget</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-25 15:45:11</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>04400b769359d7d08b6b33277bba1014</sys_id>
+        <sys_mod_count>7</sys_mod_count>
+        <sys_name/>
+        <sys_overrides/>
+        <sys_package display_value="AI Device Order Management" source="x_2312087_ai_dev_0">d7061a8593851fd08b6b33277bba106b</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="AI Device Order Management">d7061a8593851fd08b6b33277bba106b</sys_scope>
+        <sys_update_name>par_dashboard_widget_04400b769359d7d08b6b33277bba1014</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-25 16:30:18</sys_updated_on>
+        <visualization/>
+        <w>15</w>
+        <widget_props>{"filterPerMetric":[],"refreshFrequency":null,"headerTitle":"Total Cost of Delivered Devices","headerTitleAlignment":"center","wrapTitle":true,"showHeaderSeparator":false,"showHeader":true,"showBorder":true,"bareBorder":false}</widget_props>
+        <x>16</x>
+        <y>0</y>
+    </par_dashboard_widget>
+</record_update>

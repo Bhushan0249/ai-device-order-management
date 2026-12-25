@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_dashboard_canvas">
+    <par_dashboard_canvas action="DELETE">
+        <dashboard display_value="AI Device Order Dashboard">f9cbb2b69319d7d08b6b33277bba10ca</dashboard>
+        <dashboard_tab display_value="New Tab 3">0ecbf2b69319d7d08b6b33277bba1011</dashboard_tab>
+        <layout>[]</layout>
+        <sys_class_name>par_dashboard_canvas</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-25 15:25:39</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>4acbf2b69319d7d08b6b33277bba1017</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_overrides/>
+        <sys_package display_value="AI Device Order Management" source="x_2312087_ai_dev_0">d7061a8593851fd08b6b33277bba106b</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="AI Device Order Management">d7061a8593851fd08b6b33277bba106b</sys_scope>
+        <sys_update_name>par_dashboard_canvas_4acbf2b69319d7d08b6b33277bba1017</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-25 15:25:39</sys_updated_on>
+    </par_dashboard_canvas>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="AI Device Order Management">d7061a8593851fd08b6b33277bba106b</application>
+        <file_path/>
+        <instance_id>235e610c93ecdb94d9f6ddd548373c52</instance_id>
+        <instance_name>dev479782</instance_name>
+        <merge_base/>
+        <name>par_dashboard_canvas_4acbf2b69319d7d08b6b33277bba1017</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_dashboard_canvas"><par_dashboard_canvas action="INSERT_OR_UPDATE"><dashboard display_value="AI Device Order Dashboard">f9cbb2b69319d7d08b6b33277bba10ca</dashboard><dashboard_tab display_value="New Tab 3">0ecbf2b69319d7d08b6b33277bba1011</dashboard_tab><layout>[]</layout><sys_class_name>par_dashboard_canvas</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-25 15:25:39</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>4acbf2b69319d7d08b6b33277bba1017</sys_id><sys_mod_count>0</sys_mod_count><sys_name/><sys_overrides/><sys_package display_value="AI Device Order Management" source="x_2312087_ai_dev_0">d7061a8593851fd08b6b33277bba106b</sys_package><sys_policy/><sys_scope display_value="AI Device Order Management">d7061a8593851fd08b6b33277bba106b</sys_scope><sys_update_name>par_dashboard_canvas_4acbf2b69319d7d08b6b33277bba1017</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-25 15:25:39</sys_updated_on></par_dashboard_canvas></record_update>]]></payload>
+        <payload_hash>-1810859146</payload_hash>
+        <record_name/>
+        <reverted_from/>
+        <source>1f281a4d93851fd08b6b33277bba10c1</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-25 15:25:39</sys_created_on>
+        <sys_id>82cbf2b69319d7d08b6b33277bba101b</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>1a2adcec7a70000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-25 15:25:39</sys_updated_on>
+        <type>PAR Dashboard Page Canvas</type>
+        <update_guid>42cbf2b60b19d7d0395c4c216210101a</update_guid>
+        <update_guid_history>42cbf2b60b19d7d0395c4c216210101a:-1810859146</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="">c16dfefa9319d7d08b6b33277bba1000</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-25 15:32:41</sys_created_on>
+        <sys_db_object display_value="" name="par_dashboard_canvas">par_dashboard_canvas</sys_db_object>
+        <sys_id>c0b9a3b807814111842cffb6f47a81c1</sys_id>
+        <sys_metadata>4acbf2b69319d7d08b6b33277bba1017</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="AI Device Order Management" source="x_2312087_ai_dev_0">d7061a8593851fd08b6b33277bba106b</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="AI Device Order Management">d7061a8593851fd08b6b33277bba106b</sys_scope>
+        <sys_scope_delete display_value="">3ef512b4f443483097e7060347faf840</sys_scope_delete>
+        <sys_update_name>par_dashboard_canvas_4acbf2b69319d7d08b6b33277bba1017</sys_update_name>
+        <sys_update_version display_value="par_dashboard_canvas_4acbf2b69319d7d08b6b33277bba1017">82cbf2b69319d7d08b6b33277bba101b</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-25 15:32:41</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>
