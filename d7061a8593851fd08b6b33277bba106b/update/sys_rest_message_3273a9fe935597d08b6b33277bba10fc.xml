@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_rest_message">
+    <sys_rest_message action="INSERT_OR_UPDATE">
+        <access>package_private</access>
+        <authentication_type>no_authentication</authentication_type>
+        <basic_auth_password/>
+        <basic_auth_profile/>
+        <basic_auth_user/>
+        <description/>
+        <name>Carrier API</name>
+        <oauth2_profile/>
+        <protocol_name/>
+        <rest_endpoint>https://webhook.site/e108f77d-ca7c-4486-b8ef-61c272d320cb</rest_endpoint>
+        <sys_class_name>sys_rest_message</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-25 09:01:28</sys_created_on>
+        <sys_id>3273a9fe935597d08b6b33277bba10fc</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Carrier API</sys_name>
+        <sys_package display_value="AI Device Order Management" source="x_2312087_ai_dev_0">d7061a8593851fd08b6b33277bba106b</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="AI Device Order Management">d7061a8593851fd08b6b33277bba106b</sys_scope>
+        <sys_update_name>sys_rest_message_3273a9fe935597d08b6b33277bba10fc</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-25 09:01:28</sys_updated_on>
+        <use_basic_auth>false</use_basic_auth>
+        <use_mutual_auth>false</use_mutual_auth>
+    </sys_rest_message>
+</record_update>

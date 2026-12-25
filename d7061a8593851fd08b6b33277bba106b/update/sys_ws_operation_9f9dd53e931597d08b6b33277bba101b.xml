@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ws_operation">
+    <sys_ws_operation action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <consumes>application/json,application/xml,text/xml</consumes>
+        <consumes_customized>false</consumes_customized>
+        <default_operation_uri/>
+        <enforce_acl/>
+        <http_method>POST</http_method>
+        <name>Create device request</name>
+        <operation_script><![CDATA[(function process(request, response) {
+    var body = request.body.data;
+
+    var qty = parseInt(body.quantity, 10);
+    if (isNaN(qty) || qty < 1) {
+        response.setStatus(400);
+        return {
+            error: 'quantity must be a positive number'
+        };
+    }
+
+    var dev = new GlideRecord('x_2312087_ai_dev_0_ai_devices');
+    dev.addQuery('name', body.device).addOrCondition('sys_id', body.device);
+    dev.query();
+    if (!dev.next()) {
+        response.setStatus(404);
+        return {
+            error: 'device not found'
+        };
+    }
+
+    var usr = new GlideRecord('sys_user');
+    usr.addQuery('user_name', body.requester);
+    usr.query();
+    if (!usr.next()) {
+        response.setStatus(400);
+        return {
+            error: 'unknown requester'
+        };
+    }
+
+    var req = new GlideRecord('x_2312087_ai_dev_0_device_request');
+    req.initialize();
+    req.device_name = dev.getUniqueValue();
+    req.requester = usr.getUniqueValue();
+    req.quantity = qty;
+    req.description = body.justification || '';
+    req.model = dev.getValue('name');
+    req.price = dev.getValue('price');
+    req.state = 1;
+    var id = req.insert();
+
+    response.setStatus(201);
+    return {
+        number: req.getValue('number'),
+        sys_id: id
+    };
+})(request, response);]]></operation_script>
+        <operation_uri>/api/x_2312087_ai_dev_0/device_orders/request</operation_uri>
+        <produces>application/json,application/xml,text/xml</produces>
+        <produces_customized>false</produces_customized>
+        <relative_path>/request</relative_path>
+        <request_example/>
+        <requires_acl_authorization>true</requires_acl_authorization>
+        <requires_authentication>true</requires_authentication>
+        <requires_snc_internal_role>true</requires_snc_internal_role>
+        <short_description/>
+        <support_trailing_slash>false</support_trailing_slash>
+        <sys_class_name>sys_ws_operation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-25 08:36:16</sys_created_on>
+        <sys_id>9f9dd53e931597d08b6b33277bba101b</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Create device request</sys_name>
+        <sys_package display_value="AI Device Order Management" source="x_2312087_ai_dev_0">d7061a8593851fd08b6b33277bba106b</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="AI Device Order Management">d7061a8593851fd08b6b33277bba106b</sys_scope>
+        <sys_update_name>sys_ws_operation_9f9dd53e931597d08b6b33277bba101b</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-25 08:36:16</sys_updated_on>
+        <web_service_definition display_value="Device Orders">595b5936931597d08b6b33277bba1044</web_service_definition>
+        <web_service_version/>
+    </sys_ws_operation>
+</record_update>

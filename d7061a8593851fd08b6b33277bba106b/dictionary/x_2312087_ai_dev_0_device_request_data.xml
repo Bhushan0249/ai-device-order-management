@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="f8b68dfa93dd57d08b6b33277bba1099" extends="sys_import_set_row" label="device request data" max_length="40" name="x_2312087_ai_dev_0_device_request_data" type="collection">
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=justification" label="justification" max_length="40" name="u_justification" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=field_6" label="field_6" max_length="40" name="u_field_6" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=delivery_date" label="delivery_date" max_length="40" name="u_delivery_date" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=device_name" label="device_name" max_length="40" name="u_device_name" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=requester" label="requester" max_length="40" name="u_requester" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=quantity" label="quantity" max_length="40" name="u_quantity" type="string"/>
+    </element>
+</database>
