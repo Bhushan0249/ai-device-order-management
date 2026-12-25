@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_dashboard_widget">
+    <par_dashboard_widget action="INSERT_OR_UPDATE">
+        <canvas display_value="">bc6dbefa9319d7d08b6b33277bba10be</canvas>
+        <component display_value="Donut">a2b0596cec6b9d49dd1ff9bf76b5084b</component>
+        <component_props>{"configVersion":"30.0.14","showDataLabels":false,"dataLabelsType":"both","truncationType":"end","showRegister":true,"registerPosition":"bottom","registerOrientation":"horizontal","showRegisterOnSameLine":true,"showRegisterValue":true,"legendHorizontalAlignment":"center","legendExpandToFit":false,"showRegisterPercentage":false,"showPercentageOfTotalInTooltip":true,"rangesConfig":{},"colorConfig":{"type":"default"},"newReporting":false,"enableAddZerosAtApi":true,"additionalGroupByConfig":[],"dataSources":[{"isDatabaseView":false,"allowRealTime":true,"label":"Device Request","sourceType":"table","tableOrViewName":"x_2312087_ai_dev_0_device_request","preferredVisualizations":["d24d53f60350de7a652caf3188a46ed2"],"id":"dGFibGV4XzIzMTIwODdfYWlfZGV2XzBfZGV2aWNlX3JlcXVlc3QxNzk4MjEyNzE5MDM4","dataCategories":["trend","group","simple"]}],"showHeader":true,"supportsTableView":true,"showTotalAggregate":false,"showSubAggregate":false,"showFirstGroupAggregate":false,"showSecondGroupAggregate":false,"hideMatrixAggregate":false,"lineClamp":1,"headerTitleAlignment":"center","wrapTitle":false,"showHeaderSeparator":false,"contextMenuActions":[],"headerTitle":" Device Requests by State","headingLevel":2,"showBorder":true,"bareBorder":false,"telemetry":null,"showDataPassthrough":false,"showAdditionalGroupBySelector":false,"allowAdditionalGroupByPerMetric":false,"metrics":[{"dataSource":"dGFibGV4XzIzMTIwODdfYWlfZGV2XzBfZGV2aWNlX3JlcXVlc3QxNzk4MjEyNzE5MDM4","id":"7a27074b-042d-4c3e-9333-d09417ad3a11","aggregateFunction":"COUNT","numberFormat":{"customFormat":false},"axisId":"primary","label":" Device Requests by State"}],"groupBy":[{"groupBy":[{"dataSource":"dGFibGV4XzIzMTIwODdfYWlfZGV2XzBfZGV2aWNlX3JlcXVlc3QxNzk4MjEyNzE5MDM4","groupByField":"state","isRange":false,"isChoice":true,"isPaBucket":false}],"maxNumberOfGroups":10,"numberOfGroupsBasedOn":"NO_OF_GROUP_BASED_ON_PER_METRIC","showOthers":false,"disableRanges":false}],"filterPerMetric":[],"sortBy":"value","sortByOrder":"desc","trendBy":null,"showChange":false,"showChangePercentage":false,"showTarget":false,"showForecast":false,"showForecastRange":false,"showTrend":false,"showConfidenceBand":false,"showGapPercentage":false,"showSparkline":false,"showMetricLabel":false,"showThreshold":false,"showComment":false,"showTotalValue":true,"followFilters":true,"showFilterIcon":true,"enableRealTimeUpdate":false,"enableDrilldown":true,"enableClickAndStay":false,"showDataTable":true,"enableCustomEmptyState":false,"componentId":"f55e383c58f38","emptyStateIllustration":"no-data","emptyStateHeading":"No data available.","emptyStateHeadingLevel":3,"emptyStateContent":"There are no scores available for the selected criteria. Contact your admin for more info.","emptyStateAlignment":"vertical-centered","refreshFrequency":null,"hideDevSettings":false,"configPropModifiers":{},"filterConfigurations":"@state.parFilters","showMaximumRange":false,"allowChangeDateRange":false,"showDateRangeByDefault":false,"applyDateRange":false,"numberOfPeriods":3,"showAbsolutePeriod":false,"autoAggregatePeriods":false,"scoreType":null,"showChangeFrom":"previous","useCurrentDateForEnd":false,"periodOverPeriod":false,"period":"M","useDataCache":false,"cacheExpirationTime":0,"showCacheTime":true,"showExtendedErrorMessages":true,"dateFormat":"default","showRefresh":true,"showExportOptions":true,"showFilterAsSeparateSeries":false,"userInfo":"@context.session.user","colors":{},"backgroundRefreshInterval":""}</component_props>
+        <h>16</h>
+        <name/>
+        <required_translations>[{"comment":"","message":"Device Request","code":"PAR_DASHBOARD.bc6dbefa9319d7d08b6b33277bba10be.456dfefa9319d7d08b6b33277bba1016"},{"comment":"","message":" Device Requests by State","code":"PAR_DASHBOARD.bc6dbefa9319d7d08b6b33277bba10be.456dfefa9319d7d08b6b33277bba1016"},{"comment":"","message":" Device Requests by State","code":"PAR_DASHBOARD.bc6dbefa9319d7d08b6b33277bba10be.456dfefa9319d7d08b6b33277bba1016"},{"comment":"","message":"No data available.","code":"PAR_DASHBOARD.bc6dbefa9319d7d08b6b33277bba10be.456dfefa9319d7d08b6b33277bba1016"},{"comment":"","message":"There are no scores available for the selected criteria. Contact your admin for more info.","code":"PAR_DASHBOARD.bc6dbefa9319d7d08b6b33277bba10be.456dfefa9319d7d08b6b33277bba1016"}]</required_translations>
+        <stored_component/>
+        <sys_class_name>par_dashboard_widget</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-25 15:32:41</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>456dfefa9319d7d08b6b33277bba1016</sys_id>
+        <sys_mod_count>4</sys_mod_count>
+        <sys_name/>
+        <sys_overrides/>
+        <sys_package display_value="AI Device Order Management" source="x_2312087_ai_dev_0">d7061a8593851fd08b6b33277bba106b</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="AI Device Order Management">d7061a8593851fd08b6b33277bba106b</sys_scope>
+        <sys_update_name>par_dashboard_widget_456dfefa9319d7d08b6b33277bba1016</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-25 16:34:12</sys_updated_on>
+        <visualization/>
+        <w>25</w>
+        <widget_props>{"filterPerMetric":[],"refreshFrequency":null,"headerTitle":" Device Requests by State","headerTitleAlignment":"center","backgroundRefreshInterval":""}</widget_props>
+        <x>0</x>
+        <y>7</y>
+    </par_dashboard_widget>
+</record_update>
