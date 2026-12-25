@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_script">
+    <sys_script action="INSERT_OR_UPDATE">
+        <abort_action>false</abort_action>
+        <access>package_private</access>
+        <action_delete>false</action_delete>
+        <action_insert>false</action_insert>
+        <action_query>false</action_query>
+        <action_update>true</action_update>
+        <active>true</active>
+        <add_message>false</add_message>
+        <advanced>true</advanced>
+        <change_fields>false</change_fields>
+        <client_callable>false</client_callable>
+        <collection>x_2312087_ai_dev_0_device_request</collection>
+        <condition/>
+        <description/>
+        <execute_function>false</execute_function>
+        <filter_condition table="x_2312087_ai_dev_0_device_request">state=10^EQ<item display_value="Delivered" endquery="false" field="state" goto="false" newquery="false" operator="=" or="false" value="10"/>
+            <item endquery="true" field="" goto="false" newquery="false" operator="=" or="false" value=""/>
+        </filter_condition>
+        <is_rest>false</is_rest>
+        <message/>
+        <name>Send shipment to carrier</name>
+        <order>100</order>
+        <priority>100</priority>
+        <rest_method/>
+        <rest_method_text/>
+        <rest_service/>
+        <rest_service_text/>
+        <rest_variables/>
+        <role_conditions/>
+        <script><![CDATA[(function executeRule(current, previous) {
+    try {
+        var rm = new sn_ws.RESTMessageV2('Carrier API', 'create shipment');
+        rm.setStringParameterNoEscape('order_number', current.number.toString());
+        rm.setStringParameterNoEscape('device', current.device_name.getDisplayValue());
+        rm.setStringParameterNoEscape('qty', current.quantity.toString());
+        rm.setStringParameterNoEscape('address', 'Hinjewadi, Pune');
+        var resp = rm.execute();
+        gs.info('Carrier API status: ' + resp.getStatusCode() + ' body: ' + resp.getBody());
+    } catch (e) {
+        gs.error('Carrier API failed: ' + e.message);
+    }
+})(current, previous);]]></script>
+        <sys_class_name>sys_script</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-25 09:23:01</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>5e48e93293d597d08b6b33277bba1013</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name>Send shipment to carrier</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="AI Device Order Management" source="x_2312087_ai_dev_0">d7061a8593851fd08b6b33277bba106b</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="AI Device Order Management">d7061a8593851fd08b6b33277bba106b</sys_scope>
+        <sys_update_name>sys_script_5e48e93293d597d08b6b33277bba1013</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-25 09:24:16</sys_updated_on>
+        <template/>
+        <when>after</when>
+    </sys_script>
+    <sys_translated_text action="delete_multiple" query="documentkey=5e48e93293d597d08b6b33277bba1013"/>
+</record_update>
