@@ -52,7 +52,7 @@ The app is small on purpose. Four layers, and the Device Request table is the on
 | Experience | Service Portal catalog item, My Approvals and the approval email, Platform Analytics dashboard |
 | Automation | Flow Designer flow, the total cost business rule, the device details client script and UI policies, the warranty scheduled job |
 | Data | AI Devices (extends cmdb_ci), Device Request (extends task), the import staging table |
-| Integration | Inbound Scripted REST API, outbound REST call on approval, import set with its transform map |
+| Integration | Inbound Scripted REST API, outbound REST call on delivery, import set with its transform map |
 
 ---
 
@@ -64,8 +64,8 @@ The app is small on purpose. Four layers, and the Device Request table is the on
 
 1. **Order.** The requester opens **AI Device Order** in the portal, picks a device, sets the quantity and writes the business justification. A UI policy makes the justification mandatory once the quantity goes over two.
 2. **Approve.** Flow **AI Device Order Fulfillment** runs on the catalog item request, reads the variables, looks up the device and creates the Device Request. An approval goes to the approver, and the requester is notified.
-3. **Fulfil.** On approval the request moves to **Work in Progress** and a catalog task, **Prepare and dispatch the device**, is created for the dispatch team. The outbound REST call fires at this point.
-4. **Deliver.** When the request reaches **Delivered**, a UI policy makes the delivery date mandatory, so an order cannot be closed without a shipping date. Total cost stays on the record for reporting.
+3. **Fulfil.** On approval the request moves to **Work in Progress** and a catalog task, **Prepare and dispatch the device**, is created for the dispatch team.
+4. **Deliver.** When the request reaches **Delivered**, a UI policy makes the delivery date mandatory, so an order cannot be closed without a shipping date. A business rule fires the outbound REST call at this point, and total cost stays on the record for reporting.
 
 Rejected orders close as **Cancelled**, and the approval record keeps the reason.
 
@@ -120,7 +120,7 @@ Two of the nine automated tests prove this: release cannot write, dispatch canno
 | Portal catalog order | In | The normal path. Catalog item to flow to Device Request. |
 | Scripted REST API | In | Accepts a POST with basic auth, validates the payload and rejects a zero quantity. |
 | Import set | In | Bulk onboarding. Rows land in a staging table and the transform map creates Device Requests. |
-| REST call on approval | Out | Posts the approved request to an external endpoint when the approval passes. |
+| REST call on delivery | Out | Posts the delivered request to an external endpoint when the state reaches Delivered. |
 
 **On the import path, honestly:** the transform map **import device request data** maps justification to description, plus requester, quantity, device name and delivery date. The transform itself was run with a real import of 12 rows. The automated test cannot run that transform, because a scoped server side ATF step is stopped by the platform, so the test asserts the staged row and the map's source table, target table and field maps instead. The testing section says the same thing in the same words.
 
@@ -349,16 +349,16 @@ The first half of this README is the product. This half is the platform work beh
 ### 10. REST outbound
 
 <details>
-<summary><b>Calling an external endpoint on approval, and choosing the trigger</b></summary>
+<summary><b>Calling an external endpoint on delivery, and choosing the trigger</b></summary>
 
 **What it is.** An outbound REST call is the platform acting as a client: a REST message with an endpoint and a method, called from server side code, with a response you can log or branch on.
 
-**In this app.** When the approval passes, the flow posts the approved request to an external endpoint. The trigger is the approval, not the record save. An order can be saved many times while it is being prepared, but it is only ready to tell another system about once, and that moment is the approval.
+**In this app.** When the request reaches **Delivered**, a business rule posts it to an external endpoint. The trigger is the state transition, not the record save. An order is saved many times while it is being prepared and approved, but it is only ready to tell another system about once, and that moment is delivery.
 
-**What I learned.** The natural temptation is a business rule on every update, which is wrong twice: it multiplies traffic, and it can post the same order again and again. The approval branch is a once only point that carries a decision rather than a form save. The other half is failure handling: an external call can time out or return an error, so the response is worth recording instead of assuming success.
+**What I learned.** A business rule on every update is wrong twice: it multiplies traffic, and it can post the same order again and again. The condition has to be the transition into **Delivered**, plus a check that this record has not already been sent. The other half is failure handling: an external call can time out or return an error, so the response is worth recording instead of assuming success.
 
 **Interview question.** Where do you fire an outbound call, and why there?
-**Answer.** At the business event that makes it true, here the approval, so it fires once and sends a decision. Not on every update of the record, which would send the same order repeatedly and call the endpoint before the order is even approved.
+**Answer.** At the business event that makes it true, here the move to **Delivered**, so it fires once and sends a fact rather than an intention. Not on every update of the record, which would send the same order repeatedly, and not at approval, which would tell the carrier about a shipment that has not happened yet.
 
 </details>
 
