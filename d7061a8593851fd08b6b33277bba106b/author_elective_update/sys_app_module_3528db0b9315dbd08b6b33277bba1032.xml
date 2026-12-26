@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_app_module">
+    <sys_app_module action="DELETE">
+        <active>true</active>
+        <application display_value="AI Device Order Management">c9281b0b9315dbd08b6b33277bba10c1</application>
+        <assessment/>
+        <device_type/>
+        <filter/>
+        <hint/>
+        <homepage/>
+        <image/>
+        <karuna_route/>
+        <link_type>DIRECT</link_type>
+        <map_page/>
+        <mobile_title>Dashboard</mobile_title>
+        <mobile_view_name>Mobile</mobile_view_name>
+        <name/>
+        <order>100</order>
+        <override_menu_roles>false</override_menu_roles>
+        <query>now/platform/dashboard/params/sys-id/21389f0b9315dbd08b6b33277bba1094/module/3528db0b9315dbd08b6b33277bba1032</query>
+        <report/>
+        <require_confirmation>true</require_confirmation>
+        <roles/>
+        <route display_value="Dashboard">7c90512153d53210526a657920e5e6fc</route>
+        <screen display_value="Dashboard default">0d90912153d53210526a657920e5e610</screen>
+        <survey/>
+        <survey_overwrite>true</survey_overwrite>
+        <sys_class_name>sys_app_module</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-26 12:08:22</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>3528db0b9315dbd08b6b33277bba1032</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Dashboard</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="AI Device Order Management" source="x_2312087_ai_dev_0">d7061a8593851fd08b6b33277bba106b</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="AI Device Order Management">d7061a8593851fd08b6b33277bba106b</sys_scope>
+        <sys_update_name>sys_app_module_3528db0b9315dbd08b6b33277bba1032</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-26 12:08:22</sys_updated_on>
+        <timeline_page/>
+        <title>Dashboard</title>
+        <uncancelable>false</uncancelable>
+        <ux_list/>
+        <view_name/>
+        <window_name/>
+    </sys_app_module>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="AI Device Order Management">d7061a8593851fd08b6b33277bba106b</application>
+        <file_path/>
+        <instance_id>235e610c93ecdb94d9f6ddd548373c52</instance_id>
+        <instance_name>dev479782</instance_name>
+        <merge_base/>
+        <name>sys_app_module_3528db0b9315dbd08b6b33277bba1032</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_app_module"><sys_app_module action="INSERT_OR_UPDATE"><active>true</active><application display_value="AI Device Order Management">c9281b0b9315dbd08b6b33277bba10c1</application><assessment/><device_type/><filter/><hint/><homepage/><image/><karuna_route/><link_type>DIRECT</link_type><map_page/><mobile_title>Dashboard</mobile_title><mobile_view_name>Mobile</mobile_view_name><name/><order>100</order><override_menu_roles>false</override_menu_roles><query>now/platform/dashboard/params/sys-id/21389f0b9315dbd08b6b33277bba1094/module/3528db0b9315dbd08b6b33277bba1032</query><report/><require_confirmation>true</require_confirmation><roles/><route display_value="Dashboard">7c90512153d53210526a657920e5e6fc</route><screen display_value="Dashboard default">0d90912153d53210526a657920e5e610</screen><survey/><survey_overwrite>true</survey_overwrite><sys_class_name>sys_app_module</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-26 12:08:22</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>3528db0b9315dbd08b6b33277bba1032</sys_id><sys_mod_count>0</sys_mod_count><sys_name>Dashboard</sys_name><sys_overrides/><sys_package display_value="AI Device Order Management" source="x_2312087_ai_dev_0">d7061a8593851fd08b6b33277bba106b</sys_package><sys_policy/><sys_scope display_value="AI Device Order Management">d7061a8593851fd08b6b33277bba106b</sys_scope><sys_update_name>sys_app_module_3528db0b9315dbd08b6b33277bba1032</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-26 12:08:22</sys_updated_on><timeline_page/><title>Dashboard</title><uncancelable>false</uncancelable><ux_list/><view_name/><window_name/></sys_app_module></record_update>]]></payload>
+        <payload_hash>-1396399105</payload_hash>
+        <record_name>Dashboard</record_name>
+        <reverted_from/>
+        <source>1f281a4d93851fd08b6b33277bba10c1</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-26 12:08:22</sys_created_on>
+        <sys_id>35389f0b9315dbd08b6b33277bba10eb</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>1a2b24083ea0000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-26 12:08:22</sys_updated_on>
+        <type>Module</type>
+        <update_guid>f93853433cd1dbd063dfd17e09e6a7a0</update_guid>
+        <update_guid_history>f93853433cd1dbd063dfd17e09e6a7a0:-1396399105</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="Dashboard">afc853cb9315dbd08b6b33277bba10bf</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-26 12:10:57</sys_created_on>
+        <sys_db_object display_value="" name="sys_app_module">sys_app_module</sys_db_object>
+        <sys_id>025efb70c7e5482280062beb8ce5d0e4</sys_id>
+        <sys_metadata>3528db0b9315dbd08b6b33277bba1032</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Dashboard</sys_name>
+        <sys_package display_value="AI Device Order Management" source="x_2312087_ai_dev_0">d7061a8593851fd08b6b33277bba106b</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="AI Device Order Management">d7061a8593851fd08b6b33277bba106b</sys_scope>
+        <sys_scope_delete display_value="">3ef512b4f443483097e7060347faf840</sys_scope_delete>
+        <sys_update_name>sys_app_module_3528db0b9315dbd08b6b33277bba1032</sys_update_name>
+        <sys_update_version display_value="sys_app_module_3528db0b9315dbd08b6b33277bba1032">35389f0b9315dbd08b6b33277bba10eb</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-26 12:10:57</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>
