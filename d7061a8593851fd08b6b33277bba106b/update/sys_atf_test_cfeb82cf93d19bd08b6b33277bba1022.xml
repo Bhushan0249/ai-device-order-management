@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_atf_test">
+    <sys_atf_test action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <copied_from/>
+        <description/>
+        <enable_parameterized_testing>false</enable_parameterized_testing>
+        <fail_on_server_error>true</fail_on_server_error>
+        <name>Warranty scan flags a device expiring within 30 days</name>
+        <parameters/>
+        <remember/>
+        <sn_atf_tg_generated>false</sn_atf_tg_generated>
+        <sys_class_name>sys_atf_test</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-26 06:35:16</sys_created_on>
+        <sys_id>cfeb82cf93d19bd08b6b33277bba1022</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Warranty scan flags a device expiring within 30 days</sys_name>
+        <sys_package display_value="AI Device Order Management" source="x_2312087_ai_dev_0">d7061a8593851fd08b6b33277bba106b</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="AI Device Order Management">d7061a8593851fd08b6b33277bba106b</sys_scope>
+        <sys_update_name>sys_atf_test_cfeb82cf93d19bd08b6b33277bba1022</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-26 06:35:16</sys_updated_on>
+        <test_origin>manual</test_origin>
+    </sys_atf_test>
+    <sys_variable_value action="delete_multiple" query="document_key=cfeb82cf93d19bd08b6b33277bba1022"/>
+</record_update>

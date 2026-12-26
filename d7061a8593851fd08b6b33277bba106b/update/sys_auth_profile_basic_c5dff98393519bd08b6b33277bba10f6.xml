@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_auth_profile_basic">
+    <sys_auth_profile_basic action="INSERT_OR_UPDATE">
+        <name>ATF admin</name>
+        <password>﷞﷟﷒a9ffb1c393519bd08b6b33277bba10ae﷬﷔1﷬﷭Aidsv-n_B256acSDynybqQ==xz0UDYPTSjIwZ7KS-h3xza7sJGIJIVYtI-5SIg==﷮﷯</password>
+        <sys_class_name>sys_auth_profile_basic</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-26 05:42:47</sys_created_on>
+        <sys_id>c5dff98393519bd08b6b33277bba10f6</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>ATF admin</sys_name>
+        <sys_package display_value="AI Device Order Management" source="x_2312087_ai_dev_0">d7061a8593851fd08b6b33277bba106b</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="AI Device Order Management">d7061a8593851fd08b6b33277bba106b</sys_scope>
+        <sys_update_name>sys_auth_profile_basic_c5dff98393519bd08b6b33277bba10f6</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-26 05:42:47</sys_updated_on>
+        <username>admin</username>
+    </sys_auth_profile_basic>
+</record_update>

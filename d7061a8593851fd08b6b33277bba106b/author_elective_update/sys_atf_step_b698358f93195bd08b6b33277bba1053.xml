@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_atf_step">
+    <sys_atf_step action="DELETE">
+        <active>true</active>
+        <callable_outputs/>
+        <copied_from/>
+        <description>Impersonate the user: Test Release Manager with user Id: test.rel@example.com
+
+Warning: Impersonating an existing user may cause unexpected behavior for this test. Avoid potential issues by adding a 'Create a User' step instead&#13;
+See the documentation for Test Design Considerations</description>
+        <display_name>Impersonate</display_name>
+        <inputs/>
+        <mugshots_cache_json/>
+        <notes/>
+        <order>1</order>
+        <step_config display_value="Impersonate">071ee5b253331200040729cac2dc348d</step_config>
+        <sys_class_name>sys_atf_step</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-26 05:11:16</sys_created_on>
+        <sys_id>b698358f93195bd08b6b33277bba1053</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Impersonate</sys_name>
+        <sys_package display_value="AI Device Order Management" source="x_2312087_ai_dev_0">d7061a8593851fd08b6b33277bba106b</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="AI Device Order Management">d7061a8593851fd08b6b33277bba106b</sys_scope>
+        <sys_update_name>sys_atf_step_b698358f93195bd08b6b33277bba1053</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-26 05:11:16</sys_updated_on>
+        <table/>
+        <test display_value="My New TestRelease role cannot write to a device request">c9887d0b93dd5bd08b6b33277bba1014</test>
+        <timeout/>
+        <warning_message>Warning: Impersonating an existing user may cause unexpected behavior for this test. Avoid potential issues by adding a 'Create a User' step instead&#13;
+See the documentation for Test Design Considerations</warning_message>
+    </sys_atf_step>
+    <sys_variable_value action="DELETE" query="document_key=b698358f93195bd08b6b33277bba1053"/>
+    <sys_variable_value action="DELETE">
+        <document>sys_atf_step</document>
+        <document_key>b698358f93195bd08b6b33277bba1053</document_key>
+        <order>100</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-26 05:11:16</sys_created_on>
+        <sys_id>04c8f54b93dd5bd08b6b33277bba1064</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-26 05:11:16</sys_updated_on>
+        <value>06edc35a93895f148b6b33277bba1045</value>
+        <variable display_value="User">586e2c4253e0220002c6435723dc3415</variable>
+    </sys_variable_value>
+    <sys_element_mapping action="DELETE" query="table=var__m_atf_input_variable_071ee5b253331200040729cac2dc348d^id=b698358f93195bd08b6b33277bba1053"/>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="AI Device Order Management">d7061a8593851fd08b6b33277bba106b</application>
+        <file_path/>
+        <instance_id>235e610c93ecdb94d9f6ddd548373c52</instance_id>
+        <instance_name>dev479782</instance_name>
+        <merge_base/>
+        <name>sys_atf_step_b698358f93195bd08b6b33277bba1053</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_atf_step"><sys_atf_step action="INSERT_OR_UPDATE"><active>true</active><callable_outputs/><copied_from/><description>Impersonate the user: Test Release Manager with user Id: test.rel@example.com
+
+Warning: Impersonating an existing user may cause unexpected behavior for this test. Avoid potential issues by adding a 'Create a User' step instead&#13;
+See the documentation for Test Design Considerations</description><display_name>Impersonate</display_name><inputs/><mugshots_cache_json/><notes/><order>1</order><step_config display_value="Impersonate">071ee5b253331200040729cac2dc348d</step_config><sys_class_name>sys_atf_step</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-26 05:11:16</sys_created_on><sys_id>b698358f93195bd08b6b33277bba1053</sys_id><sys_mod_count>0</sys_mod_count><sys_name>Impersonate</sys_name><sys_package display_value="AI Device Order Management" source="x_2312087_ai_dev_0">d7061a8593851fd08b6b33277bba106b</sys_package><sys_policy/><sys_scope display_value="AI Device Order Management">d7061a8593851fd08b6b33277bba106b</sys_scope><sys_update_name>sys_atf_step_b698358f93195bd08b6b33277bba1053</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-26 05:11:16</sys_updated_on><table/><test display_value="My New TestRelease role cannot write to a device request">c9887d0b93dd5bd08b6b33277bba1014</test><timeout/><warning_message>Warning: Impersonating an existing user may cause unexpected behavior for this test. Avoid potential issues by adding a 'Create a User' step instead&#13;
+See the documentation for Test Design Considerations</warning_message></sys_atf_step><sys_variable_value action="delete_multiple" query="document_key=b698358f93195bd08b6b33277bba1053"/><sys_variable_value action="INSERT_OR_UPDATE"><document>sys_atf_step</document><document_key>b698358f93195bd08b6b33277bba1053</document_key><order>100</order><sys_class_name>sys_variable_value</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-26 05:11:16</sys_created_on><sys_id>04c8f54b93dd5bd08b6b33277bba1064</sys_id><sys_mod_count>0</sys_mod_count><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-26 05:11:16</sys_updated_on><value>06edc35a93895f148b6b33277bba1045</value><variable display_value="User">586e2c4253e0220002c6435723dc3415</variable></sys_variable_value><sys_element_mapping action="delete_multiple" query="table=var__m_atf_input_variable_071ee5b253331200040729cac2dc348d^id=b698358f93195bd08b6b33277bba1053"/></record_update>]]></payload>
+        <payload_hash>-1991880096</payload_hash>
+        <record_name>Impersonate</record_name>
+        <reverted_from/>
+        <source>1f281a4d93851fd08b6b33277bba10c1</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-26 05:11:16</sys_created_on>
+        <sys_id>48c8f94b93dd5bd08b6b33277bba1019</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>1a2b0c2a7360000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-26 05:11:16</sys_updated_on>
+        <type>Test Step</type>
+        <update_guid>04c8f54b46dd5bd0da2ae88569354367</update_guid>
+        <update_guid_history>04c8f54b46dd5bd0da2ae88569354367:-1991880096</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-26 05:18:46</sys_created_on>
+        <sys_db_object display_value="" name="sys_atf_step">sys_atf_step</sys_db_object>
+        <sys_id>295807a348e1477cb9d357b171eeb124</sys_id>
+        <sys_metadata>b698358f93195bd08b6b33277bba1053</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Impersonate</sys_name>
+        <sys_package display_value="AI Device Order Management" source="x_2312087_ai_dev_0">d7061a8593851fd08b6b33277bba106b</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="AI Device Order Management">d7061a8593851fd08b6b33277bba106b</sys_scope>
+        <sys_scope_delete display_value="">3ef512b4f443483097e7060347faf840</sys_scope_delete>
+        <sys_update_name>sys_atf_step_b698358f93195bd08b6b33277bba1053</sys_update_name>
+        <sys_update_version display_value="sys_atf_step_b698358f93195bd08b6b33277bba1053">48c8f94b93dd5bd08b6b33277bba1019</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-26 05:18:46</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>
